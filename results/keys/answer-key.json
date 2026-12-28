@@ -1,0 +1,202 @@
+[
+  {
+    "id": "V01",
+    "decision": "accept",
+    "why": "A fair comparison, a clear result, a similar setting and a small step that can be undone."
+  },
+  {
+    "id": "V02",
+    "decision": "reject",
+    "why": "Our own check found 64%, and the 95% measures something else."
+  },
+  {
+    "id": "V03",
+    "decision": "ask",
+    "why": "The results for Spanish and Vietnamese exist and would settle it this week."
+  },
+  {
+    "id": "V04",
+    "decision": "wait",
+    "why": "The test that answers it ends well before the order date, and waiting costs nothing."
+  },
+  {
+    "id": "V05",
+    "decision": "reject",
+    "why": "As stated, nothing could show that the claim is false, so it can’t earn points."
+  },
+  {
+    "id": "V06",
+    "decision": "accept",
+    "why": "Our own test meets the contract. The brochure exaggerates, but that isn’t the claim to decide."
+  },
+  {
+    "id": "V07",
+    "decision": "reject",
+    "why": "Homes without the device saved almost as much, so the weather explains nearly all of it."
+  },
+  {
+    "id": "V08",
+    "decision": "ask",
+    "why": "One page, available today, shows whether this product is covered."
+  },
+  {
+    "id": "V09",
+    "decision": "wait",
+    "why": "Nine days of an eight-week trial, with a holiday week in it, is too early to tell. The price holds until the trial ends."
+  },
+  {
+    "id": "V10",
+    "decision": "accept",
+    "why": "98.7% in our own random sample meets the contract, whatever the advertisement says."
+  },
+  {
+    "id": "M01",
+    "decision": "reject",
+    "why": "Counting every order that was due gives 1,940 of 2,600, about 75%, which is lower than before."
+  },
+  {
+    "id": "M02",
+    "decision": "accept",
+    "why": "The count is complete, clearly defined and checked by someone else. Missing the goal doesn’t make it wrong."
+  },
+  {
+    "id": "M03",
+    "decision": "ask",
+    "why": "The list of people who gave up exists and can change the number."
+  },
+  {
+    "id": "M04",
+    "decision": "wait",
+    "why": "Nobody has reached the months in which people usually leave, and there is time before the decision."
+  },
+  {
+    "id": "M05",
+    "decision": "reject",
+    "why": "The method changed. The unchanged survey shows no rise."
+  },
+  {
+    "id": "M06",
+    "decision": "accept",
+    "why": "Same measure, full years, same mix, and the new meter was checked against the old one."
+  },
+  {
+    "id": "M07",
+    "decision": "ask",
+    "why": "If the new checklist looks for less, the drop means nothing. Both lists are available today."
+  },
+  {
+    "id": "M08",
+    "decision": "wait",
+    "why": "The new loans are too young to fail in the usual way, and the decision isn’t due yet."
+  },
+  {
+    "id": "M09",
+    "decision": "accept",
+    "why": "Even the low end of the range is above the goal."
+  },
+  {
+    "id": "M10",
+    "decision": "reject",
+    "why": "46 of 130 learners passed, about 35%. The 92% only counts people picked to take the exam."
+  },
+  {
+    "id": "G01",
+    "decision": "accept",
+    "why": "Conditions set in advance, an outside check, a practiced way back, and only small open faults."
+  },
+  {
+    "id": "G02",
+    "decision": "reject",
+    "why": "The agreed condition failed, and changing it afterward doesn’t make the system ready."
+  },
+  {
+    "id": "G03",
+    "decision": "ask",
+    "why": "The required test sheet can be produced before the form is due."
+  },
+  {
+    "id": "G04",
+    "decision": "wait",
+    "why": "The rule needs four more days, and the old fridge works."
+  },
+  {
+    "id": "G05",
+    "decision": "reject",
+    "why": "36 tests were never run, and they cover the most important parts."
+  },
+  {
+    "id": "G06",
+    "decision": "accept",
+    "why": "They passed a mark set in advance, scored by an outsider, and the one gap is covered."
+  },
+  {
+    "id": "G07",
+    "decision": "ask",
+    "why": "A count and comparison takes minutes, and deleting can’t be undone."
+  },
+  {
+    "id": "G08",
+    "decision": "wait",
+    "why": "Only a wet season can show it. The rule asks for one, and keeping the limit is harmless."
+  },
+  {
+    "id": "G09",
+    "decision": "reject",
+    "why": "The outside check found six harmful answers against a limit of zero."
+  },
+  {
+    "id": "G10",
+    "decision": "accept",
+    "why": "Two realistic drills beat the limit, outsiders kept the time, and the fault was fixed."
+  },
+  {
+    "id": "C01",
+    "decision": "accept",
+    "why": "A lottery makes the groups comparable, and the difference is clear."
+  },
+  {
+    "id": "C02",
+    "decision": "reject",
+    "why": "Sales rise by that much every year, and also where the logo hadn’t changed."
+  },
+  {
+    "id": "C03",
+    "decision": "ask",
+    "why": "The schools were picked by lottery, so a comparison with the other 14 shows whether the breakfast made the difference. Those scores are available this week."
+  },
+  {
+    "id": "C04",
+    "decision": "wait",
+    "why": "A good study is running, crashes are rare, and the vote comes after it ends."
+  },
+  {
+    "id": "C05",
+    "decision": "reject",
+    "why": "Users slept just as long before they had the app."
+  },
+  {
+    "id": "C06",
+    "decision": "accept",
+    "why": "Chance decided the order, the effect showed up twice, and nothing else changed."
+  },
+  {
+    "id": "C07",
+    "decision": "ask",
+    "why": "The retired machine is the only other explanation. The log shows how many of the 22 accidents came from it."
+  },
+  {
+    "id": "C08",
+    "decision": "wait",
+    "why": "The harvest itself answers the question, and it comes before the deadline."
+  },
+  {
+    "id": "C09",
+    "decision": "reject",
+    "why": "Teams in the office fell just as much, so working from home isn’t the cause."
+  },
+  {
+    "id": "C10",
+    "decision": "accept",
+    "why": "Switching back and forth on a fixed schedule shows a large, steady effect. Three missing hours can’t explain it."
+  }
+]
