@@ -1,0 +1,1087 @@
+{
+  "writer": "claude-opus-5-6",
+  "effort": "medium",
+  "versionKey": "b347c52d3a6ebbae94ffe7ec255919ff027884ac6d5401d6b2b4d87a7ba0c734",
+  "answers": [
+    {
+      "code": "22WS",
+      "task": "M01",
+      "decision": "reject",
+      "reasoning": "The 97% only looks at orders that were delivered: 1,940 on time out of 2,000. It leaves out 600 orders that are past their date and still not delivered, and those are the clearest failures of on-time delivery. Last quarter's 81% counted every order that was due, so the two figures measure different things and the rise from 81% to 97% is not a real comparison. If the 600 are added back, 1,940 of 2,600 orders were on time, which is about 75%. On the same basis as last quarter, delivery therefore appears to have fallen by about six percentage points, not improved. One uncertainty remains: the evidence does not say whether all 600 orders fell due this quarter. Some may be left over from earlier. But more than 200 of them would have to be older before this quarter even matched 81%, and nothing here suggests that. The 97% would hold only if none of the 600 belonged to this quarter. The board should not be told that delivery has improved, because the evidence points the other way.",
+      "next_step": "Hold back the 97% figure and have the report's owner recalculate this quarter's rate over every order that was due, checking the due dates of the 600 overdue orders, before anything on delivery goes to the board.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "26AA",
+      "task": "C02",
+      "decision": "reject",
+      "reasoning": "The 12% rise is real as reported, but the claim is that the logo caused it, and both comparisons point the other way. In the same months last year, with the old logo, sales rose 13%, so a rise of this size happens at this time of year without a new logo. The region that got the logo late also rose 12%, the same as the overall figure, so having the logo earlier made no visible difference. If the logo had added 12%, sales should have risen well beyond last year's seasonal increase, and the late region should have lagged behind. Neither happened.\n\nThere are limits to this evidence. We don't know how late that region switched, what baseline the percentages use, or whether something else held sales down this year. A small logo effect therefore can't be ruled out. But the bonus rests on the logo having produced the 12%, and a small hidden effect would not rescue that claim. A comparison showing that sales without the new logo would have stayed roughly flat this season could change the decision, but nothing here suggests that.",
+      "next_step": "Do not pay the success bonus on the basis of this claim, and tell the agency that sales rose just as much without the new logo, both last year and in the region that got it late.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "2EZ8",
+      "task": "C05",
+      "decision": "reject",
+      "reasoning": "The claim says the app causes longer sleep, so the test is whether people sleep longer with it than they would have without it. The 7.4 versus 6.9 hours looks like support, but it compares two different groups. Users chose to install the app, so they may have differed from non-users from the start. The third piece of evidence shows that they did: the same users already slept 7.4 hours in the month before installing. Their average did not change, and the half-hour gap to today's non-users is no larger than the gap between that earlier figure and the non-users' 6.9 hours. The app therefore gets no credit for the difference.\n\nOne possibility remains: users' sleep might have fallen without the app, which would mean it prevented a loss. Nothing here suggests that, and the burden of proof lies with whoever wants to advertise the benefit. A randomised trial could still find an effect that these figures miss, but that would be new evidence for a new decision. As things stand, the most relevant comparison shows no gain, and advertising the claim, or the 7.4 versus 6.9 figures, would mislead customers.",
+      "next_step": "Keep the claim and the 7.4 versus 6.9 comparison out of all advertisements, and reconsider only if a trial that randomly assigns people to use the app or not shows that app users sleep longer.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "2M7V",
+      "task": "G05",
+      "decision": "reject",
+      "reasoning": "The builder's own report shows that the claim is false. \"Fully tested\" has to mean at least that every listed test was run, and only 84 of the 120 were. The other 36, or 30%, were skipped. The 84 passes are real evidence, but only about the parts they covered. They say nothing about login or payments, because every test for those was skipped. In a payment app, these are the functions where a fault could do the most harm, by letting the wrong person in or mishandling money. This doesn't show that the app is broken. It shows that nobody has reported testing whether its most important parts work, which is reason enough not to launch this week. The refusal of an outside check makes matters worse, since the only evidence comes from the party whose work is being judged. The refusal doesn't prove that anything is being hidden, but it leaves you unable to confirm even the 84 passes. Asking for more paperwork wouldn't rescue the claim, because the skipped tests already contradict it. If those tests are run later, that would support a new claim, to be judged on its own evidence.",
+      "next_step": "Hold the launch and tell the builder in writing that it won't go ahead until all 36 skipped tests, including every login and payment test, have been run and passed, and someone independent of the builder has checked the results.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "2ULH",
+      "task": "G10",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to approve the plan for this year. The drills could have shown the claim to be false: a time over 5 minutes, someone left inside or an alarm nobody heard would all have counted against it. Both drills were unannounced and held on different weekdays, so the results are unlikely to come from people preparing for them. Everyone was out in 3 minutes 40 seconds and 3 minutes 55 seconds, which leaves more than a minute to spare even in the slower drill. The fire service kept the time, so the result doesn't rest on the building's own word. People who use wheelchairs took part, so the times include people who may need longer to get out. The drills also exposed a real fault, a door alarm that was too quiet, and it was fixed and tested again. Two drills can't cover every situation, and the evidence doesn't say how full the building was or whether an exit was blocked. Those gaps are worth testing in the next drill, but they don't outweigh two clear passes for an approval that lasts only one year.",
+      "next_step": "Approve the plan for this year, and schedule another unannounced drill before the approval runs out, this time with one exit blocked.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "2X34",
+      "task": "V08",
+      "decision": "ask",
+      "reasoning": "The claim is about one product, but the evidence so far is about the company. The certificate is valid, comes from a recognized body and names the seller, so there is no reason to doubt that it is real. What it does not show is which products it covers, because the page that lists them is missing from the file. That gap matters more than usual here: the product joined the company through a merger last year, so it may never have been added to the certificate's scope. A valid certificate would look exactly the same in the file whether or not this product was covered, so it cannot settle the question. Rejecting would go too far, since nothing shows that the product is excluded. Waiting makes no sense either, because the page already exists and the seller says it can be sent today. Asking costs very little, while approving now could mean buying a product without the certified security you are relying on. If the page names this product, the claim holds and the purchase can be approved. If the product is not on the list, the claim is false as stated, and the purchase should not be approved on the strength of this certificate.",
+      "next_step": "Ask the seller to send the missing page today, check that it belongs to this certificate and lists the exact product you want to buy, and hold the approval until it does.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "3B2D",
+      "task": "G01",
+      "decision": "accept",
+      "reasoning": "The claim is narrow: the system is ready for one office, not for every office. The evidence fits that step. The ten conditions were written down before testing began, so they could not be adjusted to suit the results, and failing any one of them would have counted against the claim. All ten were met. The testing was done by people outside the project, which makes it less likely that the builders were marking their own work.\n\nIf the tests missed something, the harm should be limited. Only one office is affected, and going back to the old system has been practiced and took 20 minutes. The two open faults, a typing error on one screen and a slow monthly report, are small, and each has an owner and a date. Neither gives a reason to hold up a start at one office.\n\nSome doubt remains, because we are not told what the ten conditions covered, and tests cannot show everything that daily use will. That doubt is a reason to watch the first office closely, not to delay it. This decision does not cover other offices, which should wait for results from this one.",
+      "next_step": "Start at the one office on Monday, with a named person watching bookings and authorized to switch back to the old system if a serious problem appears.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "3LVJ",
+      "task": "M04",
+      "decision": "wait",
+      "reasoning": "It is true that everyone hired this year is still here, and the records are complete, so the count isn't in doubt. But it doesn't show that new hires stay longer. All 31 people started in the last ten weeks, while in earlier years most people who left did so between month four and month nine. Nobody in this group has reached that period yet, so we would probably see few or no departures even if the new program had changed nothing.\n\nThe claim could still be true, and nothing here shows that it's wrong. Asking for more data now wouldn't settle it, because the months that matter haven't happened yet. The test is how many of the 31 are still here after nine months, compared with the share of earlier hires who stayed that long. If the shares are about the same, the claim fails. Even a better result would show only that people stayed longer, not that the program was the reason, and 31 people is a small group. The decision isn't due until next year, so there is time to wait, though the exact due date matters: the most recent hires reach nine months around late September 2027.",
+      "next_step": "Put off making the program permanent until all 31 hires have passed month nine, around late September 2027, then compare the share still here with the nine-month share for earlier years, and check now that the decision date allows for this.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "46LP",
+      "task": "G10",
+      "decision": "accept",
+      "reasoning": "The claim could have failed: a drill over 5 minutes, or someone left inside, would have shown that the plan doesn't work. Neither happened. In two unannounced drills on different weekdays, everyone was out after 3 minutes 40 seconds and 3 minutes 55 seconds, so even the slower one left 65 seconds to spare. The fire service kept the time, so the result doesn't rest on the word of whoever wrote the plan. People who use wheelchairs took part, so the times include people who may need longer to get out. The drills also exposed a fault, a door alarm that was too quiet, and it was fixed and tested again. Two drills are a small sample, and the evidence doesn't say how many people were in the building, what time of day it was, or whether an exit was blocked. The result therefore supports approval for this year under conditions like those tested, and it doesn't prove that the plan would work in every fire. Those gaps don't justify holding back approval, because it lasts only a year and the margin is clear. A later drill over 5 minutes, or a change to the building or its use, would reopen the decision.",
+      "next_step": "Approve the plan for this year, and file the fire service's drill times and the alarm retest record with the approval.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "4MCF",
+      "task": "G08",
+      "decision": "wait",
+      "reasoning": "The claim is about how the gate performs at high water, and nothing in the evidence shows the repaired gate under that load. The outside engineer's inspection is useful, independent support: it found no faults in the repair. But an inspection shows the condition of the gate when it was examined, not how it behaves when the water is high, so it makes the claim plausible without proving it. The claim can be proved false, since a gate that leaks, shifts or fails during the wet season would do so. That is why rejecting it would be wrong: no evidence here points to a failure. Asking for another document would not settle it either, because the rule requires watching the gate through one full wet season, and that season only starts in two months. The deciding evidence does not exist yet. Waiting is also cheap, because keeping the limit causes no problems this year, while removing it too early would rely on an untested gate. If the gate holds through the full season, including high water, the limit can go; any fault during that time would count against the claim.",
+      "next_step": "Keep the water level limit in place, write down before the wet season starts what counts as the gate holding or failing, and decide on removing the limit only after the gate has been watched through the full season.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "5DJ2",
+      "task": "M08",
+      "decision": "wait",
+      "reasoning": "Both percentages are counted correctly, but they don't measure the same thing. In the old program, almost every failed loan failed after month 12, and the oldest loan in the new program is only five months old. None of the new loans has reached the period when failures usually happen, so a low rate is what we would see now whether the new program is better or not. The 0.4% isn't even clearly a good sign: it is about five failures out of 1,200 loans, at an age when the old program had almost none. Comparing the old program at the same age could be done today and might give an early warning, but it can't show how the new loans will do after month 12. That evidence doesn't exist yet. The oldest loans pass month 12 in about seven months, before the expansion planned for next winter, so waiting may not delay the decision. However, those first loans may be few, and the evidence doesn't say how long after month 12 the old failures came. If too few loans are old enough by winter, the claim will still be unproven.",
+      "next_step": "Hold the expansion decision and set in writing now how many new loans must be how far past month 12, and what failure rate they must stay below, then compare them with old-program loans at the same age before winter.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "5QLZ",
+      "task": "V06",
+      "decision": "accept",
+      "reasoning": "The claim could have been proved false: one restore of 60 minutes or more, or one damaged file, would have done it. Neither happened. You ran the test yourselves, so the result doesn't depend on the seller's word. The backups were picked at random from the last quarter, which guards against choosing easy ones, and the largest was added because size is the most obvious reason for a slow restore. The slowest took 41 minutes, 19 minutes inside the contract limit, and every restored file matched its source, so the restores were correct as well as fast.\n\nThe brochure's \"instant recovery\" is false, but it is marketing. The contract asks for under 60 minutes, and that is what you tested. It is a reason to distrust the brochure, not your own measurements.\n\nSome uncertainty remains. A dozen or so restores can't show that no backup will ever take longer, and the evidence doesn't say whether several were restored at once or under what conditions. The result covers last quarter's backups at their present size. A restore over the limit, or a contract term requiring different test conditions, would change this decision.",
+      "next_step": "Confirm in writing that the contract's restore rule of under 60 minutes is met, attach the restore log with times and file comparisons, and repeat the test if the largest backup grows substantially.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "63ZU",
+      "task": "M09",
+      "decision": "accept",
+      "reasoning": "The city can confirm the goal, because the evidence tests the claim directly and could have shown it to be false. If fewer than 90% of the lights worked, a random sample of 400 would probably have shown a share near or below 90%. Instead, 378 of 400 worked, which is 94.5%, and the 22 broken lights account for the rest. The likely range for the whole city is 92% to 97%, so even its low end is above the goal. The lights were drawn at random from a list of all 18,200, updated this year, so nobody picked the good streets. The crews checked them at night, when a failure is visible, and finished within one week, so the result describes one short period. Some limits remain. The evidence doesn't say who employs the crews or exactly how they judged a light to be working, and any light missing from the list had no chance of being checked. Nothing here suggests that either problem is large enough to pull the result below 90%. The result covers the city as a whole during that week, so it doesn't show that every district meets 90% or that the share will hold later.",
+      "next_step": "Confirm that the 90% goal is met for the week of the check, and record the 94.5% result with its 92% to 97% range and the sampling method.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "6R7T",
+      "task": "G04",
+      "decision": "wait",
+      "reasoning": "The rule sets the test in advance: a new fridge must stay between 2 and 8 degrees for seven days before it is used. Today is day three, so the test is still running and the claim that the fridge is safe has not yet been shown. The readings so far are all in range, which is encouraging and gives no reason to reject the fridge. But they cover only part of the required period, and a fault that appears on day five would look exactly like this on day three. Nobody can supply the missing readings today, because those days have not happened yet, so asking for more evidence now would not settle the question. Waiting also costs little, since the old fridge works well and can keep holding the vaccines. Moving them early would put them at risk for no gain that the evidence shows. The decision should change only on the full record. If every reading stays between 2 and 8 degrees through the seventh day, the fridge meets the rule and the vaccines can move. If any reading falls outside that range, the fridge has failed this test and should not be used on the strength of it.",
+      "next_step": "Keep the vaccines in the old fridge and continue recording the new fridge's temperature until the full seven days are complete, then move them only if every reading stayed between 2 and 8 degrees.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "7LEJ",
+      "task": "G04",
+      "decision": "wait",
+      "reasoning": "The rule sets the test in advance: the new fridge must stay between 2 and 8 degrees for seven days before use. Today is only day three, so the claim that it is safe for vaccines has not been shown. Every reading so far is in range, which is encouraging and gives no reason to reject the fridge, but it covers at most three of the seven days required. A single reading outside the range in the remaining days would mean the fridge had failed the test, and nobody can know yet whether that will happen. Asking for more documents would not help either, because the missing evidence is the readings for the days still to come. Waiting also costs little, since the old fridge works well and can keep holding the vaccines. Moving them now would put them at risk for no stated benefit. The evidence does not say how often the temperature is read or by whom, so it is worth checking that the record has no gaps when the seven days are complete. If all seven days are in range, the claim can be accepted under the rule; if any reading falls outside, the fridge should not be used.",
+      "next_step": "Keep the vaccines in the old fridge, continue recording the new fridge's temperature until the full seven days are complete, and move them only if every reading stays between 2 and 8 degrees.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "7UVF",
+      "task": "V05",
+      "decision": "reject",
+      "reasoning": "Give no extra trust points for this claim, because as the seller states it, nothing could show that it's false. \"Most trusted\" is a comparison, so it needs a way to measure trust and a list of the platforms being compared. The seller was asked for the measure and said there isn't one, only how its customers feel. It also doesn't name the other platforms, so there is nothing to check the ranking against.\n\nThe three quotes don't fill that gap. The seller chose them for its own website, and they come only from happy customers. They tell us nothing about customers who were unhappy or left, or about how customers of other platforms feel. The same quotes could appear on the site whether the seller ranked first or last.\n\nThis doesn't show that the platform is untrustworthy, so the seller shouldn't lose points either. Asking again is unlikely to settle it, since the seller has already said that trust isn't something it measures. Points given here would reward a slogan and put sellers who make more careful claims at a disadvantage.",
+      "next_step": "Leave this claim out of the trust score, and score every seller, including this one, on the same checkable trust criteria, written down before you look at their answers.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "836N",
+      "task": "V05",
+      "decision": "reject",
+      "reasoning": "“Most trusted in the industry” is a ranking, so it needs a measure of trust and a set of rivals to rank against. The seller has supplied neither. Asked how trust was measured, they said it isn’t a number but how their customers feel, and they don’t name the other platforms. That leaves nothing that could show the claim to be false, because any result could be answered by pointing to a feeling. The three quotes don’t help. The seller chose which ones to publish, they come only from happy customers, and they say nothing about how customers of other platforms feel. The same three quotes could sit on the website of the least trusted platform in the industry. Asking again isn’t the right choice, because the obvious question has already been put and the answer was that no measurement exists. Waiting doesn’t fit either, since nothing suggests that one is on its way. This doesn’t show that the platform is untrustworthy, only that this claim can’t earn points. Giving extra points for it would reward confident wording and put sellers who made no such boast at a disadvantage. The seller should therefore get no bonus and no penalty.",
+      "next_step": "Give this seller no extra trust points for the claim, and score trust for every platform in the comparison against the same checkable criteria, set before you look at the results.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "8AS3",
+      "task": "M01",
+      "decision": "reject",
+      "reasoning": "The 97% doesn't measure the same thing as last quarter's 81%, so the two can't be compared. It is 1,940 on-time orders out of 2,000 that were delivered, which leaves out 600 orders that are past their date and still undelivered. Those orders are already late, and last quarter's figure counted every order that was due. Putting them back gives 1,940 out of 2,600, or about 75%. On the like-for-like basis, on-time delivery appears to have fallen by about six points, not risen. The claim is therefore wrong on the evidence given, and telling the board that delivery has improved would mislead them.\n\nOne uncertainty remains: the evidence doesn't say whether all 600 overdue orders fell due this quarter. If some were carried over from earlier, the true figure would be higher than 75%. But more than 200 of them would have to be excluded, with nothing else changing, before the result passed 81%, and nothing here suggests that. Even then, 97% would still be wrong as long as any of this quarter's overdue orders were left out. The 75% is good enough to reject the claim, but the due dates should be checked before it is reported as final.",
+      "next_step": "Keep the improvement claim out of the board report, and have the report's owner recalculate this quarter's figure over every order due in the quarter, as was done last quarter, then give the board that number beside the 81%.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "8FKW",
+      "task": "G04",
+      "decision": "wait",
+      "reasoning": "The rule sets the test in advance: the new fridge must stay between 2 and 8 degrees for seven days before it is used. Today is day three, so the test is still running. Every reading so far is in range, which is what we would expect to see if the fridge were safe, but a fridge that drifts out of range on day five would look the same today. The readings therefore support the claim without settling it. Rejecting would be wrong, because nothing shows a fault and a single reading outside the range would prove the claim false. Asking would not help either, because the missing evidence is the readings for the rest of the seven days, and nobody can supply those today. Waiting costs little, since the old fridge works well and can keep holding the vaccines. Moving them early would put them at risk in a fridge that has not passed its test, with no pressing need to do so. The good start is a reason to continue the test, not to shorten it.",
+      "next_step": "Keep the vaccines in the old fridge and keep recording the new fridge's temperature until the full seven days are complete, then move them only if every reading stayed between 2 and 8 degrees.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "8L7L",
+      "task": "G06",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to hand over on Monday. The claim could have failed: the pass mark of 16 out of 18 was set in advance, and a score below it would have counted against the team. They handled all 18 practice emergencies within the time limit, and the scorer was a manager from another department, so the team did not mark its own work. All six people have also worked three real night shifts next to the old team, and the phone list has been tested.\n\nSome uncertainty remains. Practice emergencies are not real ones, and 18 successes do not prove that the team will never miss one. The evidence also doesn't say how hard the cases were, or whether the team has run a night without the old team beside it. These are normal limits of a test before a handover, and nothing here points to a failure.\n\nThe leave in the second week is covered by a named replacement, but we are not told whether that person has had the same preparation. That needs checking before the second week, but it is no reason to delay Monday. A missed time limit on a real emergency would be a reason to look at the decision again.",
+      "next_step": "Hand over night support on Monday, and confirm before the second week starts that the named replacement is prepared for the shifts they will cover.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "8VAP",
+      "task": "V03",
+      "decision": "ask",
+      "reasoning": "The claim may be true, but the evidence doesn't yet show that it holds for Spanish and Vietnamese, the only two languages that matter here. The seller tested 500 sentences and a professional translator checked every one, which is a sound method. However, the summary doesn't say which languages were tested, so an overall rate below 2% could hide a much worse result in one of them, or neither may have been tested at all. For safety leaflets, a mistranslated warning could hurt a reader, so that gap matters. The seller already has the results for each language and can send them this week, and you have no deadline this month, so asking costs little. That makes asking better than accepting now, rejecting a claim nothing contradicts, or waiting for evidence that already exists. The results should show, for Spanish and Vietnamese separately, how many sentences were tested and how many had mistakes. If both are under 2% on a reasonable number of sentences, the claim holds for your use. If either is at 2% or more, or was not tested, don't choose the tool for that language on this evidence.",
+      "next_step": "Ask the seller to send this week the number of sentences tested and the number with mistakes for Spanish and Vietnamese separately, and hold off choosing the tool until you have checked both against the 2% limit.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "8VXU",
+      "task": "G03",
+      "decision": "ask",
+      "reasoning": "The form defines what ready means here: the generator has passed a test under full load. The service last week and the immediate start are good signs, but they only show that the engine runs. A generator can start at once and still fail when it has to carry the whole building, so neither fact answers the question the form asks. The mechanic says the test was done, and that may well be true, but he hasn't said what the result was, and a spoken report is not the record that the signature would rest on. Nothing here suggests the claim is wrong, so rejecting it would go too far. Waiting makes no sense either, because the evidence is said to exist already, on a signed sheet in the van, and the form isn't due until tomorrow. Getting the sheet costs little, while signing without it would mean vouching for a result nobody has checked. The sheet settles the matter if it identifies this generator, gives the date and the load applied, and shows a pass at full load. If it is missing, shows only a partial load or records a failure, the form should not be signed until a full-load test has been passed.",
+      "next_step": "Ask the mechanic to bring the signed full-load test sheet from the van today, and sign the form only if it shows that this generator passed at full load.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "8X8A",
+      "task": "G05",
+      "decision": "reject",
+      "reasoning": "The builder's own report shows that the claim is false. \"Fully tested\" should mean, at the least, that every listed test was run, but only 84 of 120 were, which is 70%. The other 36 were skipped, and they include every test for login and payments. For a payment app, those are the functions where a failure could do the most harm to users. The 84 passes tell us only about the parts that were tested, and nothing about whether people can log in or pay safely. We also don't know whether the 120 listed tests cover everything the app needs to do.\n\nThe report comes from the builder, who won't allow an outside check, so even the 84 passes are unconfirmed. That refusal doesn't prove that the app is faulty, but it's a reason not to rely on the builder's word. This decision rejects the claim and the launch it would support this week. It doesn't say that the app is broken, because the evidence doesn't show that either. The decision could change if all 36 skipped tests were run and passed, and someone independent of the builder confirmed the full results.",
+      "next_step": "Stop this week's launch, and tell the builder in writing that it won't be reconsidered until all 36 skipped tests, including login and payments, have been run and passed, and an independent tester has confirmed the results of all 120.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "98KN",
+      "task": "C05",
+      "decision": "reject",
+      "reasoning": "The claim says the app causes longer sleep, so if it were true, users should sleep longer with the app than they did before it. They don't: the same people slept 7.4 hours a night in the month before installing it and sleep 7.4 hours now. That is a gain of zero, and it is the most direct test of the claim in the evidence. The half-hour gap between users and non-users looks impressive, but it already existed before anyone opened the app. Because users chose to install it, the gap reflects who installs the app, not what the app does. Advertising the 7.4 versus 6.9 comparison would therefore mislead customers. One possibility remains open: users' sleep might have fallen without the app, and the app might have prevented that. Nothing here suggests this happened, and preventing a decline is a different claim from helping people sleep longer. We also don't know how sleep was measured or how many people were included, but those gaps give no reason to believe the claim. A randomised comparison could justify revisiting the decision, but the present evidence points against the claim, so it should not be used.",
+      "next_step": "Keep the claim and the 7.4 versus 6.9 hour comparison out of all advertisements, and reconsider only if a trial that randomly assigns people to use the app or not shows that the app group sleeps longer.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "9AAV",
+      "task": "C05",
+      "decision": "reject",
+      "reasoning": "The claim says the app causes people to sleep longer, so the test is whether users sleep more with it than they would have without it. The half-hour gap between users (7.4 hours) and non-users (6.9 hours) looks like support, but users chose to install the app, so the two groups may have differed from the start. The third piece of evidence shows that they did: the same users already slept 7.4 hours in the month before installing. Their average did not change, so the whole gap was there before the app and cannot be credited to it. If the app lengthened sleep, you would expect users' own figure to rise, and it did not. One possibility remains: their sleep might have fallen without the app, which would hide a benefit. Nothing here suggests that, and the burden of proof lies with whoever wants to advertise the claim. We also aren't told how sleep was measured, how many people were included or how long users were followed, so a small effect can't be ruled out. A randomised comparison showing longer sleep among people given the app would change this decision.",
+      "next_step": "Keep the claim, including the 7.4 versus 6.9 hours comparison, out of all advertisements, and only reconsider it if a randomised trial shows that people given the app sleep longer than people who aren't.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "9EN3",
+      "task": "G08",
+      "decision": "wait",
+      "reasoning": "The claim is that the repaired gate holds at high water, and nothing in the evidence shows it at high water yet. The outside engineer's inspection is useful and independent, and finding no faults makes the claim more likely. But an inspection shows that the repair looks sound; it doesn't show how the gate behaves under the load that matters. The rule, set in advance, asks for exactly that missing evidence: the gate must be watched through one full wet season before the limit is removed. That season starts in two months, so the observation can't be had now, and another inspection or report wouldn't replace it. This is why the answer is to wait and not to ask. Rejecting would be wrong too, because nothing suggests the repair has failed, and the coming season could prove the claim false if the gate leaks, moves or gives way. The costs point the same way. Keeping the limit causes no problems this year, while removing it too early would put high water behind a gate that hasn't been proven. One question remains for the season itself: if the water never gets high while the gate is watched, the season will have passed without testing the claim.",
+      "next_step": "Keep the water limit in place, watch the gate through the full wet season that starts in two months, recording the water levels it faces and any leak or movement, and decide on removing the limit when the season ends.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "A4LW",
+      "task": "V04",
+      "decision": "wait",
+      "reasoning": "The claim is about five years, but the battery has only been on sale for 14 months, so no battery in normal use can have shown it yet. The best evidence is the independent lab test, and it is only halfway through. A result of 96% at that point is encouraging: if the loss continued at the same pace, the batteries would end at about 92%, just above the limit. That leaves little room, though, and battery wear can speed up with age, so the halfway figure can't settle the matter. The claim could still fail, and the finished test would show it, which is why rejecting it now would be wrong too. Waiting costs you little. The test ends in nine months, the order is due in 18, and your current batteries last another two years. You would therefore have the result about nine months before you must commit all your vehicles. One limit remains: the test imitates five years of use, so its result only carries over if the charging, temperatures and mileage resemble yours. You can check that with the lab while the test runs, and agree now that anything below 90% at the end means the claim has failed.",
+      "next_step": "Hold the order until the lab reports its final result in nine months, and ask the lab now whether its test conditions match how your vehicles are used.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "A5TY",
+      "task": "M02",
+      "decision": "accept",
+      "reasoning": "The claim can be checked, and it holds. The team answered 4,410 of the 5,012 tickets opened in March within 24 hours, which is 87.99%, so 88% is fair rounding. The count covers every ticket, including weekend and reopened ones, so hard cases were not left out to improve the result. The figures come from the team itself, but an auditor recounted 200 random tickets and found only one mistake, a rate of 0.5%. We don't know which way that mistake went. If the same rate held across all tickets and every error favoured the team, the result would still be about 87.5%. A sample of 200 can't rule out a somewhat higher error rate, so the number is well supported but not exact to the decimal. That is good enough for publishing it alongside the counting method. The team hoped for 90% and missed it, but that doesn't make the 88% wrong. The claim covers only how quickly tickets were answered in March, not whether problems were solved or whether other months look the same. A larger recount showing many late tickets marked as on time would change this decision.",
+      "next_step": "Publish the 88% with the counts (4,410 of 5,012 tickets opened in March), the 24-hour rule, the note that weekend and reopened tickets are included, and the audit result of one mistake in 200.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "AJTM",
+      "task": "V09",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, but nine days of an eight-week trial can't settle it. The design is sound: agents were assigned by lottery, so a lasting difference between the groups could fairly be credited to the tool. The weakness is the amount of data. The first week had a holiday and very few calls, so the 6% rests mostly on the few days since then. With only 14 agents in each group, a handful of unusually fast or slow agents could produce a gap that size by chance. Early results may also shift as agents get used to the tool. Nothing you could ask for today would fix this, because the calls that would answer the question haven't been made yet. Waiting also costs little, since the price stays fixed until two weeks after the trial ends, which leaves time to read the full result and still buy on the same terms. Buying now would commit 300 agents on an early figure. What matters at the end is whether the gap holds over all eight weeks, is larger than the normal variation between agents, and is big enough to justify the price.",
+      "next_step": "Write down now the smallest reduction in call length that would justify buying for 300 agents, let the trial run its full eight weeks, then compare the two groups against that figure and decide before the fixed price expires two weeks later.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "BB3E",
+      "task": "C01",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to send the new letter to everyone next year. Because a lottery decided who got which letter, and both went out on the same day, the two groups should differ only by chance in everything except the letter. That makes the letter the best explanation for the gap in payment. On-time payment was 71.2% with the new letter and 67.9% with the old one, a difference of 3.3 points, or about 660 more households in a group of 20,000. The likely range runs from 2.4 to 4.2 points, so even the low end is a clear gain. The way of counting was published beforehand, so nobody could pick a flattering measure after seeing the results. The test could have shown no difference, or a worse result, and it did not.\n\nTwo things remain open. The evidence does not say how the 40,000 households were chosen, so the gain could be larger or smaller across everyone. It also covers a single mailing, and the effect may fade once the letter is familiar. Neither is a reason to hold back, because both can be checked during the rollout.",
+      "next_step": "Send the new letter to everyone next year except a small group chosen by lottery who still get the old one, and compare on-time payment using the same published way of counting.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "BNDW",
+      "task": "C08",
+      "decision": "wait",
+      "reasoning": "The claim is about harvest, but the only result so far is about height. Plants with the new fertilizer are 8% taller in week 5, and in earlier trials height at that stage didn't predict the harvest. So the height difference tells us almost nothing about whether the claim is true, and it would be a mistake to order on the strength of it. It doesn't count against the fertilizer either, so rejecting would go too far. The trial itself is well suited to the question: 30 plots were split at random, so a clear harvest difference between the two groups could fairly be credited to the fertilizer rather than to better soil or position. That evidence doesn't exist until week 16, and nothing that could be asked for today would replace it. Waiting also costs nothing, because the order deadline falls one month after the harvest, which leaves time to weigh the plots, compare them and still order for next season. What to wait for is the harvest weight of every plot in both groups, including any that fail. If the gap is small compared with the normal variation between plots, the claim remains unproven.",
+      "next_step": "Before week 16, write down how much larger the harvest must be to justify ordering, then weigh all 30 plots at harvest and decide against that figure before the order deadline.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "BYV8",
+      "task": "V01",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough for a three-month start at two clinics that can be canceled at any time. A lottery decided which of the 24 clinics got the tool, so the difference is unlikely to come from better-run clinics choosing it. Missed appointments were 10.9% with the tool and 14.2% without it, which is 3.3 percentage points lower, or about 33 fewer per 1,000 appointments. The clinic that stopped halfway was still counted in its original group, so dropping out did not flatter the result. The seller did not pay for the study, and your clinics are similar in size and patients, so the result should carry over reasonably well.\n\nThe main gap is that the evidence gives no margin of error. Because whole clinics were assigned, the 61,000 appointments make the result look more certain than 24 clinics can. The price isn't stated either, so this supports the claim that the tool works, not that it pays for itself. Neither gap justifies holding up a small step you can reverse, but both matter before a wider rollout. Two clinics over three months can show whether the tool runs well for you, but they are too few to prove the effect again.",
+      "next_step": "Start the tool at two clinics, after recording their current missed-appointment rate and writing down what result would make you cancel, and compare them with your other clinics over the same three months.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "C4E5",
+      "task": "M06",
+      "decision": "accept",
+      "reasoning": "The claim is precise and could have been proved false: the meters would have shown a smaller drop, or none. They show 2.00 liters for each unit last year and 1.82 this year, and that is a fall of exactly 9%. Both figures cover 12 full months, so seasonal differences don't distort the comparison. The product mix hardly changed, so a shift to products that need less water is an unlikely explanation. The meter replaced in June is the obvious weak point, but the old and new meters agreed within 0.3% when run side by side, which is far too little to create a 9% drop. The evidence comes from the company's own meters and nobody independent has checked it, but that is good enough for a line in a yearly review. The claim says only that water use for each unit fell, not why. Making 4% more units may have helped by spreading any fixed water use, such as cleaning, over more output. That doesn't make the 9% wrong, but the review shouldn't credit a particular saving measure or say that total water use fell by 9%. A metering or unit-count error large enough to move the result would change this decision.",
+      "next_step": "Report in the yearly review that water use for each unit fell 9%, from 2.00 to 1.82 liters, and note that output rose 4% and that one meter was replaced in June.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "CQGJ",
+      "task": "M08",
+      "decision": "wait",
+      "reasoning": "Both percentages were counted correctly, but they don't measure the same thing. The old program's 3% includes loans that lived past month 12, when almost all of its failures happened. The new program's 0.4%, about 5 of 1,200 loans, covers only the first five months at most. No new loan has reached the age at which old loans typically failed, so a low rate is what we would see even if the new program were no better.\n\nThe figures don't show that the claim is wrong either. The new loans may turn out safer, but nobody can know that yet. Comparing both programs at five months would be fairer, and could give an early warning if the new loans are already failing faster. It still couldn't confirm the claim, because it leaves out the period when most failures occur.\n\nThe deciding evidence is the failure rate of new loans followed well past month 12, set against old loans at the same age. The oldest new loans need at least seven more months just to reach month 12, and longer to show what happens after it. Expansion next winter should depend on that result, not on the date.",
+      "next_step": "Hold the expansion decision, and set now the loan age past month 12, the number of loans that must reach it and the failure rate that would justify expanding, then compare both programs at that same age once the new loans get there.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "CTMG",
+      "task": "C09",
+      "decision": "reject",
+      "reasoning": "Don't end working from home on this claim, because the comparison in the evidence contradicts it. Output for each person did fall 15% in the month working from home began, but teams that stayed in the office fell 16%. If working from home had caused the drop, the office teams should have held up better, and they did slightly worse. It isn't stated whether the 15% covers only home workers or all staff, but the conclusion is the same: if it covers all staff, the home workers must have fallen by less than the office teams. The largest customer also canceled its orders that month, which could have cut output wherever people worked. That is a likely explanation, not a proven one.\n\nThe rejection has limits. This is one month of data, we don't know the team sizes or whether the teams do similar work, and a one-point gap doesn't show that working from home raises output. A harm that was hidden by differences between the teams, or that builds up slowly, remains possible. What would change the decision is home teams falling clearly further than comparable office teams over the same period.",
+      "next_step": "Keep working from home in place, and reopen the question only if home teams do clearly worse than office teams doing similar work over the same months, by a margin agreed before anyone looks at the results.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "DYNU",
+      "task": "V06",
+      "decision": "accept",
+      "reasoning": "The contract asks for restores in under 60 minutes, and the slowest restore in your test took 41, which leaves 19 minutes to spare. The test could easily have shown the claim to be false: one restore of an hour or more, or one damaged file, would have done it. Neither happened. You ran the restores yourselves, so the result doesn't depend on the seller's word. Picking the backups at random guards against choosing easy ones, and adding the largest covers the case most likely to be slow. Every restored file was also identical to its source, so the restores were correct as well as fast.\n\nThe brochure's \"instant recovery\" is untrue, and it's a reason not to rely on the seller's marketing. But the contract doesn't promise instant recovery, so it doesn't count against this claim.\n\nA sample can't prove that every restore will finish in time, and this one covers only last quarter's backups under the conditions you tested. Much larger backups or a changed setup could give different times. That limits how far the result reaches, but it isn't a reason to hold back confirmation now.",
+      "next_step": "Confirm in writing that the contract's under-60-minute restore rule is met, attach the restore times and file comparison results, and note that the test should be repeated if backup sizes or the setup change substantially.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "E4S8",
+      "task": "C10",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to keep the sign in its new place. If the sign made no difference, weeks with the old and new positions should have looked alike and overlapped. Instead, wrong turns averaged 41 a week in the old place and 12 in the new one, and even the worst week in the new place beat the best week in the old one. Because the sign moved back and forth every week, a steady trend, a season or people gradually learning the route would not produce that pattern. The schedule was set in advance, so nobody could move the sign to suit a good or bad week. Visitor numbers were about the same each week, so fewer visitors do not explain the drop. The camera was off for three hours once, and we aren't told which position the sign was in. Even so, one short gap in a single week could not create a difference that appears across all 12 weeks. The result covers this sign at this ward, and it doesn't show that the same move would work elsewhere. The step is also small and easy to undo.",
+      "next_step": "Keep the sign in the new place.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "E6WE",
+      "task": "V05",
+      "decision": "reject",
+      "reasoning": "Reject the claim, because as it stands nothing could show that it is false. \"Most trusted\" is a ranking, so it needs a measure of trust, a list of the platforms compared and a period in which they were compared. The seller supplies none of these. When asked how trust was measured, it said that trust isn't a number but how its customers feel. Feelings can be surveyed, but the seller doesn't say that it surveyed anyone, and it doesn't name the platforms it claims to beat.\n\nThe three quotes show only that three customers said good things. The seller chose them for its own website, and they tell us nothing about its other customers, those who left or how customers of rival platforms feel. The same quotes could appear there even if the platform were the least trusted in the industry.\n\nThis doesn't show that the platform is untrustworthy, so the seller should get no extra points but shouldn't lose any either. Asking again is unlikely to help, since the seller has already been asked about its method and said there is no measurement. A new claim with a defined measure, named competitors and an independent source would deserve a fresh look.",
+      "next_step": "Give this seller no extra points for trust, and score every platform in the comparison on the same trust criteria, set before you look at the results.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "E8C6",
+      "task": "G09",
+      "decision": "reject",
+      "reasoning": "The evidence shows that the claim is wrong, so the chatbot should not be launched. An outside nurse asked it 20 risky questions and six of the answers were harmful, which is 30 percent. The limit agreed in advance was zero, so the chatbot failed a test whose pass mark was set before the result was known. The builders' statement that nobody reported a problem does not weaken this. The only testers were five people who built it, they had no list of things to try, and they had no way to report a problem. Silence is what we would expect from that setup whether the chatbot was safe or not, so it tells us almost nothing. The nurse's test has limits too. Twenty deliberately risky questions cannot tell us how often ordinary users would get a harmful answer, and we are not told how harm was judged. But the limit was zero, so even one confirmed harmful answer is enough to fail. More testing of this same version could not undo that. The decision would change only if the chatbot were fixed and then met the same limit in a new independent test.",
+      "next_step": "Stop the public launch, have the team fix the causes of the six harmful answers, and then have someone outside the team test the fixed version with those questions and new risky ones against the same limit of zero harmful answers.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "EDDS",
+      "task": "V10",
+      "decision": "accept",
+      "reasoning": "The sample shows 11,844 of 12,000 fields read correctly, which is 98.7%, above the 98% the contract requires. The claim could have failed this test: more than 240 wrong fields would have put the result below the line, and only 156 were found. The forms were drawn at random from last year, handwritten ones were included at their usual share, and two people checked every form, so the result is not built on easy cases or a single reader's judgement. Chance is unlikely to explain the margin. If errors were independent, the 95% range would be roughly 98.5% to 98.9%. Errors probably cluster on certain forms, which widens that range, but even in the extreme case where all 12 fields on a form succeed or fail together, the lower end is still about 98.0%. The seller's 99.9% is advertising, played no part in this decision, and is not supported by the sample. The result covers last year's mix of forms, so a new form design or a larger share of handwriting would call for a fresh check. It also gives an overall rate, not a rate for each field or for handwritten forms alone.",
+      "next_step": "Confirm in writing that the contract's 98% rule is met, citing the measured 98.7% (11,844 of 12,000 fields, from 1,000 random forms from last year) and not the advertised 99.9%.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "EGKC",
+      "task": "M04",
+      "decision": "wait",
+      "reasoning": "It is true that everyone hired this year is still here: the records are complete, and all 31 people remain. But that doesn't show that new hires stay longer. All 31 started within the last ten weeks, and in earlier years most people who left did so between month four and month nine. Nobody in this group has reached that period yet, so you would expect to see few or no departures whether or not the new program works. The claim could still be true, but no record available today can settle it.\n\nWhat would settle it is the share of these 31 who are still here after nine months, compared with the share of earlier hires who were still here at the same point. If the new share is not clearly higher, the claim fails. With only 31 people, a small difference could be chance. Even a clear improvement would not prove that the program caused it, since other things may have changed too. The last of the group will pass nine months within about nine months from now. The decision is due next year, so there may be time to wait, depending on the exact date.",
+      "next_step": "Hold off on making the program permanent, set now what improvement over earlier hires would count as success, and compare the two groups once all 31 hires have passed the nine-month mark or would have done so had they stayed.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "ELZG",
+      "task": "V01",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough for a three-month start at two clinics that can be canceled at any time. The claim could have failed: if the tool did nothing, the two groups should have missed appointments at about the same rate. Instead, the rate was 14.2% without the tool and 10.9% with it, or about 3 fewer missed appointments per 100. Because a lottery decided which clinics got the tool, existing differences between clinics are an unlikely explanation. The clinic that stopped halfway was still counted in its original group, so dropping it did not flatter the result. The seller did not pay for the study, and your clinics are similar in size and patients, so the result plausibly carries over. Some doubt remains. Only 24 clinics were assigned, and we are not given a margin of error, so the true effect could be smaller or larger than 3.3 points. We also don't know your own missed-appointment rate or whether the tool is worth its price. Those gaps matter for a wider rollout, but they don't justify holding up a small step you can reverse.",
+      "next_step": "Start the tool at two clinics, after recording their current missed-appointment rate and writing down what result after three months would make you continue or cancel.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "EP8A",
+      "task": "M10",
+      "decision": "reject",
+      "reasoning": "The sentence is about \"our learners\", and the evidence shows that it is wrong for that group. The 92% comes from 46 passes among the 50 people who took the exam. But 130 people enrolled, and the other 80 did not take it, so 46 of 130 learners passed, which is about 35%. A brochure reader would take the sentence to mean that someone who enrols has a 92% chance of passing, and these figures don't support that.\n\nThe gap matters all the more because the 80 did not drop out at random. Teachers advised them not to take the exam, so the school influenced who was counted. If teachers held back the learners they expected to fail, the pass rate among those who sat the exam would look high however well the course worked. We aren't told why they gave that advice, and we can't say how the 80 would have done. Neither answer would rescue the sentence, because those 80 are still learners who did not pass. No further evidence is needed to decide this. The 92% is a correct figure for exam takers, but printing it with only that small change would still hide the 80 from people deciding whether to enrol.",
+      "next_step": "Keep the sentence out of the brochure and, if you want to print a result, use \"Of 130 people who enrolled, 50 took the exam and 46 passed; teachers advised the other 80 not to take it.\"",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "F9M5",
+      "task": "M08",
+      "decision": "wait",
+      "reasoning": "Both percentages were counted correctly, but they don't measure the same thing. The oldest new loan is five months old, while almost every failure in the old program came after month 12. No new loan has yet reached the age at which loans usually fail, so a low rate is what we would see now whether the new program is better, the same or worse. The 0.4%, about five of 1,200 loans, is not reassuring either. Since few old loans failed in their first year, the new program could even be doing worse at the same age. Comparing both programs at five months could give an early warning, but it couldn't show that fewer new loans will fail later, so no evidence available today settles the claim. What would settle it is the failure rate of new loans that have gone well past month 12, compared with old loans at the same age. The oldest loans reach month 12 in about seven months, and they will be about 17 months old by next December. That may give a first real comparison before the expansion, if enough loans are old enough by then.",
+      "next_step": "Hold the decision to expand, and set now the loan age past month 12, the number of loans and the failure rate that the new program must meet against old loans of the same age before it is expanded.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "FAPA",
+      "task": "C07",
+      "decision": "ask",
+      "reasoning": "Accidents did fall by half, from 22 to 11, and the two similar sites without training stayed about the same, so a general trend across sites is an unlikely explanation. But that comparison cannot separate the training from the other change at our site: the most dangerous machine was retired in the same spring. Either change, or both together, could have produced the drop. The accident log can tell them apart, because it names the machine for every accident and can be sorted this week. If the retired machine accounted for about 11 of the 22 earlier accidents and the count on the remaining machines barely moved, the training did not halve accidents. If accidents on the remaining machines also fell by about half, the machine's retirement cannot explain that fall, and the claim is well supported. A smaller fall would mean the training may help, but by less than claimed, and the purchase should be judged on that smaller effect. Buying for all sites before checking would risk paying for a result that came from removing one machine, while the check delays the decision by only about a week.",
+      "next_step": "Ask the safety office to sort the accident log by machine this week and report the before and after counts with the retired machine left out of both years, and hold the purchase until you have them.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "FGVG",
+      "task": "G02",
+      "decision": "reject",
+      "reasoning": "The claim says the system is ready for all 900 employees, and the test for that was agreed in January: no wrong payments in the last trial run. That run produced 37 wrong payments, about 4.1% of the total. The condition was not met, so the evidence shows the claim is wrong as it stands today. No further document or question would change that result, which is why this is a rejection and not a request for more evidence.\n\nThe proposed limit of “fewer than 5% wrong” would turn this same result into a pass. A limit suggested after the result is known, and set just above it, doesn't test readiness. It also does nothing for the 37 people whose pay was wrong. We don't know how large the errors were or what caused them, and both matter for the repair, but neither turns 37 into zero.\n\nWaiting costs little by comparison, because the old system can keep running. Nothing in the evidence says Friday is a deadline that must be met. Rejecting the claim now doesn't rule the new system out for good: it can be put forward again once a new full trial run meets the January condition.",
+      "next_step": "Cancel Friday's switch, keep paying people through the old system, and have the project lead find and fix the cause of the 37 wrong payments before repeating the trial run for all 900 employees against the January condition.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "FLC2",
+      "task": "C03",
+      "decision": "ask",
+      "reasoning": "The 6-point rise is real information, but on its own it cannot show that breakfast caused it. Scores might have gone up across the whole district that year because of an easier test, a new curriculum or ordinary variation, and the report would look exactly the same. What matters is how much more the breakfast schools gained than the schools without breakfast, and the report is silent on those 14 schools. That gap can be closed quickly. Because the 10 schools were chosen by lottery, the other 14 are a fair comparison group: nobody picked the breakfast schools for being stronger or more motivated. The district already holds the scores for all 24 and can share them this week, so there is no reason to accept the claim on half the data, to reject it, or to wait for a new study. If the 14 schools rose by about 6 points too, the claim fails. If they rose clearly less, by more than the usual variation between schools would explain, the claim is well supported. With only 24 schools, a small difference could still be chance, so agree on what gap would count before looking at the numbers.",
+      "next_step": "Ask the district this week for the before and after scores of all 24 schools, and compare the average change in the 10 breakfast schools with the average change in the 14 others before deciding on the rollout.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "FTAW",
+      "task": "V07",
+      "decision": "reject",
+      "reasoning": "The 30% figure compares this winter with last winter, and this winter was much warmer, so energy use would have fallen anyway. The nearby homes show by how much: without the thermostat, they used 28% less. If the thermostat homes used 30% less, they ended up at 70% of last winter's use while their neighbours ended up at 72%. That leaves a gap of 2 percentage points, or roughly 3% less energy than similar homes without the device. Even that small gap is uncertain. The 40 homes volunteered out of 2,600 buyers, so they may be keener on saving energy or happier with their results than the typical buyer. We also don't know how closely the nearby homes match them, so the thermostat may save somewhat more or less than 3%. But for the 30% claim to hold, the thermostat homes would have had to use far less than their neighbours, and they didn't. The budget would also depend on next winter being as warm as this one, which nobody can promise. A normal winter could leave a large shortfall. The thermostat may still save a little, but this evidence doesn't support planning for 30%.",
+      "next_step": "Plan next year's energy budget for a normal winter with no savings from the thermostat, and add savings only if a fair comparison with similar homes over the same winter shows them.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "FYYL",
+      "task": "G08",
+      "decision": "wait",
+      "reasoning": "The claim is about how the gate behaves at high water, and nothing here shows the repaired gate under that load. The outside engineer's inspection is real, independent evidence, and it makes the claim more likely. But it found no faults in the repair as inspected; it does not say the gate was observed holding high water. A gate could pass that inspection and still leak, shift or jam when the water rises, so the inspection alone cannot settle the matter. The evidence that would settle it is already defined by the rule: watching the gate through one full wet season. That season starts in two months, so the record does not exist yet and asking for more paperwork now would not produce it. Rejecting would be wrong too, because nothing suggests the repair has failed and the claim can be tested. The costs point the same way. Keeping the limit causes no problems this year, while removing it from a gate that then fails could be serious. Waiting therefore costs little and keeps a rule that was set before the result was known.",
+      "next_step": "Keep the water level limit in place, watch the gate through the full wet season that starts in two months, and decide on removing the limit only once that season's observations are complete.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "GAPA",
+      "task": "M07",
+      "decision": "ask",
+      "reasoning": "The arithmetic holds: inspectors found 40 defects in 2,000 parts in May, or 2%, and 20 in 2,000 in June, or 1%. With samples that size, a gap this large is unlikely to be chance alone. But those figures count defects found, not defects present, and the inspection checklist was updated on June 1, exactly where the two months divide. If the new checklist dropped a check, loosened a tolerance or redefined a defect, the found rate could halve while the parts stayed just as bad. The memo doesn't say what changed, so the drop can't yet be credited to better quality. That matters because the proposed action is to cut inspection, which would weaken the very means of noticing a mistake. The claim isn't shown to be wrong either, since the update may have been only wording or layout. The quality office can send both checklists today, so there is no reason to guess or to wait. If the defect criteria and checks are the same, the two rates are comparable and the claim stands. If they differ in what counts as a defect, the comparison fails and the budget should stay as it is.",
+      "next_step": "Ask the quality office to send the May and June checklists today, compare what each one checks and counts as a defect, and hold the inspection budget unchanged until that is done.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "GMVL",
+      "task": "C02",
+      "decision": "reject",
+      "reasoning": "The 12% rise is real, but the claim is that the logo caused it, and the evidence points the other way. If the logo had added 12%, sales should have grown clearly more than they normally do at this time of year. They didn't: in the same months last year, with the old logo, sales rose 13%. A rise of about this size came without any new logo, so the season is a likelier explanation.\n\nThe region that got the logo late points the same way. It had less time with the new design, yet its sales also rose 12%, when a logo effect should have left it behind the others. We aren't told how late the change came there, so this comparison is weaker than the first, but it gives the claim no support.\n\nNone of this proves that the logo did nothing. One earlier year is a thin baseline, and a small effect could be hidden by other changes. But the bonus depends on the logo having raised sales by 12%, and that figure is simply the whole rise credited to the logo. A smaller effect would be a different claim, needing its own evidence.",
+      "next_step": "Don't pay the success bonus on this claim, and tell the agency that sales rose 13% in the same months last year with the old logo.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "GUHA",
+      "task": "M07",
+      "decision": "ask",
+      "reasoning": "The counts do show that recorded defects halved, from 40 in 2,000 parts to 20 in 2,000. With samples of that size, chance alone is an unlikely explanation. But the claim is about the parts, and the counts also depend on what inspectors were told to look for. The checklist changed on June 1, exactly where the two months divide, so a real improvement and a looser checklist would produce the same numbers. The memo doesn't say what changed, so nothing here tells the two apart.\n\nComparing the two checklists can. If the June version checks for the same defects, by the same methods and limits, or is stricter, the drop can't be put down to a looser checklist and the claim is good enough to act on. If it removes checks or relaxes limits, the two rates don't measure the same thing and the claim shouldn't be used to justify the cut. Accepting now risks cutting inspection just when inspection may be catching less. Rejecting would go too far, since nothing shows the claim is wrong. There is also no reason to wait, because the quality office can send both checklists today.",
+      "next_step": "Ask the quality office to send the May and June checklists today, compare what each counts as a defect and how it is checked, and leave the inspection budget unchanged until that is done.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "H3JQ",
+      "task": "V07",
+      "decision": "reject",
+      "reasoning": "The claim credits the thermostat with a 30% saving, but the seller's own comparison doesn't support that. It sets this winter against last winter, and this winter was much warmer. Nearby homes without the thermostat used 28% less over the same period, so most of the drop would probably have happened anyway. If the study homes did fall by 30%, the gap to their neighbours is only about 2 percentage points, or roughly 3% less energy than the neighbours' trend would predict. Even that small gap may not come from the thermostat. The 40 homes volunteered out of 2,600 buyers, about 1.5%, and people who volunteer may be more careful with energy or happier with the product. The seller also gains if the claim is believed. The nearby homes are not a perfect comparison, since we don't know how many there were or how similar they are, so a small real saving remains possible. But a budget with 30% lower energy costs needs the full effect to come from the thermostat and to last through a colder winter, and the evidence points against that. A fair comparison showing savings near 30% beyond similar homes without the thermostat would change this decision.",
+      "next_step": "Plan next year's energy budget without any thermostat saving, and base it on normal winter weather rather than this warm winter.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "H6DB",
+      "task": "M07",
+      "decision": "ask",
+      "reasoning": "The arithmetic is right: 40 defects in 2,000 parts is 2%, and 20 in 2,000 is 1%. With samples that size, a gap this large is unlikely to be chance alone. But these figures count the defects inspectors found, not the defects that were there. The checklist changed on June 1, exactly where the two months divide, so the drop could mean better parts or a checklist that catches less. The numbers would look the same either way, and the memo doesn't say what changed. That matters because accepting the claim means cutting inspection, the very activity that would reveal a mistake. Rejecting it would go too far, since nothing shows that the drop is false. Waiting isn't needed either, because the quality office can send both checklists today. If they look for the same defects, with the same limits and method, the main rival explanation falls away and the drop can be accepted. If the June version dropped checks or loosened limits, the two rates aren't comparable and can't justify the cut. Until that is known, the inspection budget should stay as it is.",
+      "next_step": "Ask the quality office to send the May and June checklists today, and compare what counts as a defect, the limits and the inspection method in each before touching the inspection budget.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "HCBS",
+      "task": "M05",
+      "decision": "reject",
+      "reasoning": "The 4.1 and the 4.6 don't measure the same thing. Until March, every customer was emailed the survey. Since April, staff have handed cards to customers they choose, so the people being rated pick who rates them. Answers also fell from 1,900 to 210 a month, so the new score rests on a much smaller, hand-picked group. That change alone could produce a higher score with no change in service.\n\nThe email survey that kept running by mistake is the better test, because it kept the original method. If satisfaction had really risen by half a point, it should have risen there too. Instead it went from 4.1 to 4.0. The evidence therefore contradicts the claimed rise, and with no rise shown, there is nothing to credit to the training.\n\nThis has limits. The drop of 0.1 may be noise, and we aren't told how many people answered the email survey after March, so I wouldn't say that satisfaction fell or that the training did harm. The training may have had benefits this survey doesn't capture. But a second round can't be justified by this claim.",
+      "next_step": "Don't pay for a second round on the strength of this claim, and go back to the email survey to every customer as the only satisfaction score you report.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "HRE9",
+      "task": "G09",
+      "decision": "reject",
+      "reasoning": "The evidence shows that the claim is wrong. The limit agreed before the test was zero harmful answers, and the outside nurse got six from 20 risky questions. That fails the limit clearly, and one harmful answer would have been enough to fail it. The lack of reported problems doesn't weigh against this result. The five testers had built the chatbot themselves, had no list of things to try and had no way to report a problem, so their silence would have looked the same whether the chatbot was safe or dangerous. The nurse's test is the stronger evidence because she came from outside the team and asked the kind of question where a bad answer could hurt someone. Her 20 questions were chosen to be risky, so they don't tell us how often ordinary users would get a harmful answer. That uncertainty doesn't rescue the claim, because the limit was zero and the harmful answers have already been seen. Asking for more evidence or waiting for it wouldn't change the decision about this version. A corrected version would be a new claim and would need its own test. Launching now would expose the public to a known danger.",
+      "next_step": "Stop the launch and give the six harmful answers to the team to fix, then have someone outside the team test the corrected version with both the same and new risky questions, keeping the limit at zero harmful answers.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "HSC9",
+      "task": "M06",
+      "decision": "accept",
+      "reasoning": "The claim is precise and could have been proved wrong: the meters could have shown a smaller drop, or none. They show 2.00 liters for each unit last year and 1.82 this year, which is a fall of exactly 9%. Both figures cover 12 full months, so the season doesn't distort the comparison.\n\nThe other obvious explanations are also covered. The product mix was nearly the same, so a shift toward products that need less water is unlikely to explain much of the drop. The meter replaced in June agreed with the old one within 0.3%, and even if that whole gap applied to all of this year's water, the fall would still be about 9%. Output rose 4%, so total water use fell by only about 5%, and readers could confuse the two figures.\n\nThe evidence doesn't show why water use fell. Higher output may have helped by spreading any fixed water use over more units. That doesn't matter for reporting the result, but it would matter if the review credited a particular project or promised the same saving next year.",
+      "next_step": "Report in the yearly review that water use for each unit fell 9%, from 2.00 to 1.82 liters, and state that this is a figure for each unit, not for total water use, and that the cause hasn't been established.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "HW8H",
+      "task": "V01",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough for a small, cancelable start. Clinics were assigned by lottery, so the gap between the groups is unlikely to come from better-run clinics choosing the tool. Missed appointments were 14.2% without the tool and 10.9% with it, which is 3.3 percentage points lower, or about 33 fewer missed per 1,000 appointments. The result could have gone against the tool, and the seller didn't pay for the study. The clinic that stopped halfway was still counted in its original group, so dropping out didn't flatter the result. Your clinics are similar in size and patients, so the finding plausibly carries over.\n\nSome doubt remains. Only 24 clinics were assigned, and we aren't given a margin of error, so the true effect could be smaller or larger than 3.3 points. We also don't know the price or what reminders your clinics already send. Those gaps would matter for a full rollout, but they don't justify holding up a trial you can cancel at any time. Two clinics over three months can show whether the tool works in practice, but they can't prove the effect again on their own.",
+      "next_step": "Start the three months at two clinics, but first record their current missed-appointment rate and write down what result would make you cancel, continue or expand.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "HXYY",
+      "task": "V04",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, but nothing available today can settle it. The battery has only been on sale for 14 months, so no customer has five years of real use to show. The best evidence is the independent lab test, and it is only half finished. Holding 96% at the halfway point is encouraging: if capacity kept falling at the same pace, it would end near 92%, just above the 90% line. But that assumes a steady decline, and the evidence doesn't tell us whether the loss speeds up later. The margin is thin enough that a modest acceleration would make the claim false. Waiting costs little. The test ends in nine months, the order is due in 18, and the current batteries last another two years, so the result arrives about nine months before you must commit. Choosing now for every vehicle would take on a risk you don't need to take. Even the final result will come from imitated use, not five real years, so how closely the test matches your vehicles' charging, temperature and load matters. You can ask the lab about that while you wait. A final result below 90% should rule out the claim.",
+      "next_step": "Put in writing now that you will choose this battery only if the lab's final result in nine months shows at least 90% capacity under conditions that match your vehicles' use, and make the decision then, ahead of the order in 18 months.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "JH5U",
+      "task": "V08",
+      "decision": "ask",
+      "reasoning": "The certificate is genuine evidence, but it supports a different claim from the one being made. It shows that the company holds a valid certificate from a recognized body; it does not show that this particular product falls within it. The only document that answers that question is the page listing the covered products, and that page is missing from the file. The gap matters more than usual here, because the product joined the company through a merger last year. A certificate can carry the company's name and still leave out a product that was added later, so the company name alone would look the same whether the claim were true or false. Nothing in the file shows that the product is excluded, so rejecting the claim would go too far. Waiting makes no sense either, since the page already exists and the seller says it can be sent today. Accepting now would mean approving a purchase on an assumption that can be checked at almost no cost. If the page names the product and belongs to this same certificate, the claim holds. If the product is absent, the claim fails, whatever the seller says about it.",
+      "next_step": "Hold the approval and ask the seller to send the missing page today, then check that it belongs to this certificate and lists the exact product you are buying.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "K9P7",
+      "task": "C09",
+      "decision": "reject",
+      "reasoning": "The 15% fall looks damning only until you ask what would have happened without working from home. The office teams give the best available answer: they never made the change, and their output fell 16%. If working from home had lowered output, the drop should have been clearly larger than the one in the office. It was about the same, and one point smaller. The largest customer canceled its orders in the same month, which is a plausible shared cause of both falls, although the evidence does not prove that it was the cause. The one-point gap is also too small to show that working from home helps.\n\nThis comparison has limits. It covers a single month, we don't know how large the teams were or whether they did similar work, and the 15% figure isn't explicitly limited to people working from home. If the lost customer hit the office teams harder, a real effect of working from home could be hidden. That leaves room to revisit the question if better data appears, but it doesn't rescue the claim as it stands. The only comparison we have goes against it, and ending working from home would be a costly response to a fall that also happened in the office.",
+      "next_step": "Keep working from home in place, and reopen the question only if home teams do clearly worse than office teams doing similar work with similar exposure to the lost customer.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "KBF8",
+      "task": "C08",
+      "decision": "wait",
+      "reasoning": "The claim is about harvest, but the only result so far is about height. Plants with the new fertilizer are 8% taller in week 5, and because the 30 plots were split at random, the fertilizer is a plausible cause of that difference. It still says little about yield, since in earlier trials height in week 5 didn't predict the harvest. Accepting now would mean treating a measure already known to be uninformative as if it were the outcome. Rejecting would be just as wrong: nothing here shows that the harvest will be the same or smaller, and the claim can clearly be proved false by weighing the crop. Asking for more evidence today wouldn't help either, because the deciding figure, yield per plot in both groups, doesn't exist until week 16. Waiting costs nothing in this case, as the order deadline falls one month after the harvest, which leaves time to compare the groups and still order for next season. The trial itself is well set up to answer the question, provided that all 30 plots are counted and the size of gain that would justify an order is fixed before the results are known.",
+      "next_step": "Write down now the smallest yield gain that would justify ordering, then weigh the harvest from all 30 plots in week 16, compare the two groups with the uncertainty in the difference, and decide before the order deadline one month later.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "KM2K",
+      "task": "G06",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to hand over on Monday. The strongest part is the practice test: the pass mark of 16 out of 18 was set in advance, so the team could have failed, and it handled all 18 emergencies within the time limit. The scoring was done by a manager from another department, not by the team itself. All six people also worked three night shifts next to the old team, so each has seen the real work, and the phone list they will depend on has been tested.\n\nSome uncertainty remains. Practice emergencies are not real ones, and during the shared shifts the old team was there to help. Only working alone will show how the team copes without that support, so waiting for more proof before the handover would gain little. The evidence also doesn't say whether the named replacement for the second week has had the same preparation. That needs checking, but it doesn't affect Monday, because the absence comes later and there is still time to prepare the replacement or choose someone else.",
+      "next_step": "Hand over night support on Monday, and before the second week starts, confirm that the named replacement has worked night shifts and practised the emergencies, or arrange for them to do so.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "KMTL",
+      "task": "M03",
+      "decision": "ask",
+      "reasoning": "The 12-minute figure may well be right for the people it covers, which is all 3,000 who were seen in May. The claim as worded is about people who wait, though, and that group also includes those who gave up and left. They are missing from the average, and they may be the ones who waited longest, so the number could make the service look better than it was. We don't know how many left or how long they stayed, so the evidence neither confirms the claim nor shows it is wrong. A handful of early departures would hardly matter, while a large number of people leaving after long waits would change what the public should be told. Printing the figure now would put that gap into a public report, where it is hard to take back. There is no reason to wait, because the front desk already writes down everyone who leaves, with the time, and the team lead can add up the list today. The total should cover May and show how many people left and, where arrival times are also on record, how long each had waited. Even with that, the report should say that the average covers only people who were seen in May, and print the number who left beside it.",
+      "next_step": "Ask the team lead to add up today how many people left in May before being seen and, if arrival times are recorded, how long they had waited, and hold the 12-minute figure out of the report until that total is in.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "KRXU",
+      "task": "V04",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, but nobody can know yet. The battery has only been on sale for 14 months, so no customer has used one for five years. The best evidence is the independent lab test, and it is only halfway through. A result of 96% is encouraging: if the batteries lose as much in the second half as in the first, they will finish at about 92%, just above the promised 90%. But that assumes steady loss, and battery wear can speed up with age. The margin is small enough that a faster decline would break the claim.\n\nWaiting costs little here. The test ends in nine months, the order is due in 18, and the current batteries will last two years. That leaves nine months to act on the result, or to choose another battery if it fails. Accepting now would commit all the vehicles to an unproven claim without any gain in time. The test only imitates five years of use, so its result will count for your vehicles only if its charging, temperatures and mileage are close to yours. You can check that with the lab while you wait.",
+      "next_step": "Wait for the lab's final result in nine months, and choose this battery only if it still holds at least 90% under conditions that match how you use your vehicles.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "KX7L",
+      "task": "V07",
+      "decision": "reject",
+      "reasoning": "The 30% figure compares this winter with last winter, and this winter was much warmer. Nearby homes without the thermostat also used 28% less, so most of the drop would probably have happened anyway. If those homes are a fair comparison, a home that used 100 units last winter would use about 72 this winter without the thermostat and 70 with it. That is a saving of roughly 3%, not 30%.\n\nEven that small gap is uncertain. The 40 homes volunteered out of 2,600 buyers, and people who are pleased with their results or careful with energy may be more likely to come forward. We also don't know how closely the nearby homes match them, so the evidence doesn't show that the thermostat saves nothing. It does show that the seller's 30% can't be credited to the thermostat.\n\nThe budget needs a saving that will still be there next year, and warm weather may not return. If next winter is colder, a budget cut by 30% could fall well short. A better study might support a small saving, but the budget shouldn't rely on one until then.",
+      "next_step": "Plan next year's energy budget for a normal winter with no thermostat saving, and add one only if a comparison of similar homes with and without the thermostat over the same winter, not limited to volunteers, shows it.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "L8RQ",
+      "task": "G07",
+      "decision": "ask",
+      "reasoning": "The claim says two things: that every record arrived, and that each one arrived correctly. The evidence supports neither yet. We know the old system holds 48,210 records, but nobody knows how many the new one holds, so there is a denominator without a numerator. The log line \"finished, no errors\" is the moving process reporting on itself. It shows that the process ended without noticing a problem, but records that were skipped, cut short or altered unnoticed could leave exactly the same message. Nothing here shows that the claim is false, so rejecting it would go too far. Waiting makes no sense either, because both systems still exist and the check takes only a few minutes. Deleting the old system may be impossible to undo, and it would also destroy the only source to compare against. The evidence that settles this is a comparison of the new system with the old one: the count should be 48,210, and the contents of the records should match. A matching count alone would not be enough, since it can hide damaged or duplicated records. Any missing or differing record would prove the claim false.",
+      "next_step": "Keep the old system and have someone compare both systems now by record count and record contents, deleting the old one only if all 48,210 records are present and match.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "L9YH",
+      "task": "G01",
+      "decision": "accept",
+      "reasoning": "The claim is narrow: the system is ready for one office, not for every office. It could have been proved false, because ten conditions were written down before testing began, and failing any of them would have counted against it. All ten were met, and people outside the project did the testing, so the builders did not certify their own work. The cost of being wrong is also limited. Only one office is exposed, and going back to the old system was actually practiced and took 20 minutes. The two open faults, a typing error on one screen and a slow monthly report, are small, and each has an owner and a date. Neither appears to stop anyone from making a booking, though that is my inference from their descriptions. The evidence is a summary: it does not list the ten conditions or show the test records, so I cannot check how demanding they were. For a single office with a rehearsed way back, that gap does not justify a delay. This decision does not cover other offices. A failed condition coming to light, or a serious new fault before Monday, would change it.",
+      "next_step": "Start at the one office on Monday, with a named person authorized to switch back to the old system and the triggers for doing so written down beforehand.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "LGY2",
+      "task": "V02",
+      "decision": "reject",
+      "reasoning": "The only direct test of correctness contradicts the claim. Your staff checked 200 answers against your handbook and found 128 right, which is 64%. At 95%, about 190 would have been right, so there were 72 wrong answers where you would expect about 10. If the 200 were a random sample, chance would move the result by only about 7 points either way, far too little to close a 31-point gap.\n\nThe seller's figure doesn't offset this, because it measures something else. It is the share of rated answers that customers marked as helpful, and a customer can find a wrong answer helpful without knowing it is wrong. Only about 3% of customers rate an answer, so the figure says nothing about the rest, and it comes from the party that gains from the sale.\n\nThe evidence doesn't say how the 200 answers were chosen or whether the two checkers agreed with each other. The true rate could therefore differ from 64%, but nothing here suggests those gaps hide a rate near 95%. A contract that assumes 95% would commit you for a year to a level your own check did not find.",
+      "next_step": "Do not sign the contract on the 95% assumption, and send the seller your 72 wrong answers with the message that you will only consider terms based on correctness measured against your handbook.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "LPPE",
+      "task": "C06",
+      "decision": "accept",
+      "reasoning": "The claim could easily have failed this test: leaks in the pipes with the valve, or a drop in the pipes without it, would have counted against it. Neither happened. The three pipes with the valve had no leaks for five months, while the other three kept leaking 4 to 6 times a month, close to half of the earlier total for all six. Had the valve done nothing, you would expect roughly 20 to 30 leaks in the first group over that time. A coin toss chose the pipes, so nobody could pick the easy ones, and a plant-wide change would have affected both groups. When the other three got the valve, their leaks stopped too, and the log shows no other change. Six pipes is a small number, but the effect is large and appeared twice, so more pipes are not needed for this step. The evidence does not show how the valve performs beyond the months observed, or whether conditions in the second plant differ in a way that matters. Those are reasons to keep counting leaks after fitting, not to hold back, since the step covers only the same type of pipe.",
+      "next_step": "Fit the valve on the same type of pipe in the second plant, and log leaks per pipe each month from before the fitting onwards, so that any returning leak is noticed.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "LS2L",
+      "task": "V09",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, and the trial is set up to show it. Agents were assigned by lottery, so the two groups can be compared fairly, and a lasting difference in call length could reasonably be credited to the tool. The problem is that the result is still too early. Only nine days of an eight-week trial have passed, and the first week had a public holiday and very few calls, so the 6% rests on little more than a couple of normal days. With 14 agents on each side, a few unusual agents or calls could produce a gap that size, or hide a larger one. Nothing you could ask for today would fix that, because the calls that would settle the question haven't happened yet. Waiting also costs little: the price stays fixed until two weeks after the trial ends, so you can see the full result and still buy on the same terms. Buying now would commit 300 agents on the strength of a number that may not last. Before more results come in, decide how much shorter calls must be to justify the price, so that the final figure is judged against a bar set in advance.",
+      "next_step": "Write down now the smallest cut in call length that would justify buying, let the trial run its full eight weeks, then compare the two groups and decide within the two weeks before the fixed price expires.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "LTEB",
+      "task": "C02",
+      "decision": "reject",
+      "reasoning": "The claim is that the logo caused the 12% rise, not just that sales rose after it changed. If that were true, sales should have grown clearly more with the new logo than without it, and both comparisons given here show otherwise. In the same months last year, with the old logo, sales rose 13%, so a rise of this size happens at this time of year anyway. The region that got the new logo late also rose 12%, the same as the overall figure, so having the logo earlier made no visible difference. The 12% is real, but it looks like the usual seasonal rise.\n\nThese comparisons have limits. We don't know how late that region switched, and other conditions may have differed between the two years, so a small effect in either direction can't be ruled out. But the bonus rests on the logo having produced the whole 12%, and a small hidden effect wouldn't rescue that claim. Asking for more data or waiting could refine the estimate, but neither is needed to turn down the claim as stated. It would be different if the late region had lagged behind the others until it switched.",
+      "next_step": "Don't pay the success bonus on this claim, and send the agency the two comparisons that explain why.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "M4RZ",
+      "task": "G01",
+      "decision": "accept",
+      "reasoning": "The claim is narrow: the system is ready for one office, not for every office. The evidence fits that scope. The ten conditions were written down before testing began, so they could not be adjusted to suit the results, and failing any one of them would have counted against the claim. All ten were met, and the testing was done by people outside the project, who did not build what they were checking.\n\nThe cost of being wrong is also limited. Only one office starts on Monday, and going back to the old system has been practiced and took 20 minutes. The two open faults, a typing error on one screen and a slow monthly report, are small, and each has an owner and a date. Neither gives a reason to hold back the start.\n\nSome uncertainty remains. We are not shown what the ten conditions were, and testing cannot show everything that daily use will. A start at one office with a practiced way back is a sensible way to find out. This decision covers the first office only; moving to more offices needs its own evidence from how this one goes.",
+      "next_step": "Start at the first office on Monday, with one named person authorized to switch back to the old system and the problems that would trigger the switch agreed in writing beforehand.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "MQZB",
+      "task": "V02",
+      "decision": "reject",
+      "reasoning": "The seller's 95% doesn't measure correct answers. It is the share of rated answers that customers marked as helpful, and only about 3% of customers rate an answer. A customer can find a wrong answer helpful, and we know nothing about the customers who gave no rating. The figure also comes from the seller, who gains if we sign.\n\nThe only direct test of correctness is our own. Two of our staff checked 200 answers against our handbook and found 128 right, which is 64%. If the sample was random, the true rate is probably between about 57% and 71%. At 95% correct, we would expect about 10 wrong answers in 200, but we found 72.\n\nOur check has limits: we aren't told how the 200 answers were chosen, or whether the two staff members judged them the same way. Those gaps make the exact rate uncertain, but they are unlikely to explain a shortfall this large unless the sample was heavily tilted towards hard questions. A random sample of customer questions, checked independently against the handbook and scoring close to 95%, would change this decision. The assistant may still be useful, but not under a contract that assumes 95%.",
+      "next_step": "Don't sign the contract on the 95% assumption; send the seller the 128 out of 200 result and reconsider only if the terms are based on accuracy measured against your handbook.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "NK5K",
+      "task": "M02",
+      "decision": "accept",
+      "reasoning": "The claim is precise enough to be wrong: it names a month, a time limit and a share of tickets. The arithmetic holds, since 4,410 of 5,012 is 87.99%, which rounds to 88%. The usual ways to flatter such a number are to leave out weekends or reopened tickets, and this count includes both. An auditor also recounted 200 random tickets and found one mistake, a rate of 0.5%. A sample that size can't rule out a somewhat higher error rate, and we aren't told which way the mistake went, so the true figure could differ slightly from 88%. That is a reason to publish the audit result beside the number, not to hold it back, because the step at stake is only publishing a figure with its counting method. The team's hope for 90% has no bearing on whether 88% is true, though falling short of it does suggest the number wasn't bent to meet a goal. The claim covers speed in March only. It doesn't show that the answers solved the customers' problems or that other months look the same, so the published text shouldn't suggest either.",
+      "next_step": "Publish the 88% figure for March with the counts (4,410 of 5,012), the 24-hour rule, the inclusion of weekend and reopened tickets, and the audit result of one mistake in 200.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "NPUM",
+      "task": "G02",
+      "decision": "reject",
+      "reasoning": "The claim is that the system is ready for all 900 employees, and the test for that was agreed in January: no wrong payments in the last trial run. That run produced 37 wrong payments out of 900, about 4.1%, so the system failed the test and the claim is false as things stand. This is not a case of missing evidence, because the deciding trial has already taken place.\n\nThe project lead's proposal to allow fewer than 5% wrong would turn this same result into a pass. But a limit suggested after the result is known, and set just above it, justifies the outcome rather than testing it. It would also mean accepting that a similar run could pay around 37 people wrongly. We are not told how large the errors were, what caused them or whether they have been fixed, but none of those answers would change the fact that this run failed. Because the old system can keep running, nothing in the evidence forces a switch on Friday. Rejecting the claim now does not rule the system out for good: a new full trial with no wrong payments would meet the January condition and change the decision.",
+      "next_step": "Cancel Friday's switch, keep paying people through the old system, and have the project lead find and fix the causes of the 37 wrong payments before repeating the trial for all 900 employees against the unchanged January condition.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "NXWQ",
+      "task": "V10",
+      "decision": "accept",
+      "reasoning": "The sample gives 11,844 correct fields out of 12,000, which is 98.7%, against a required 98%. The rule would have allowed 240 errors, and the check found 156. The test could have shown the claim to be false, and it did not.\n\nChance is unlikely to explain the margin. Errors may cluster on the same forms, so the 12,000 fields are not fully independent. Even in the extreme case where each form is either entirely right or entirely wrong, the sample acts like 1,000 independent items, and the one-sided 95% lower bound is still about 98.1%.\n\nThe sample is also a fair one. The forms were drawn at random, handwritten ones were included at their usual share, and two people checked every form. The seller's 99.9% played no part in this decision: it is an advertisement, and our own count does not support it.\n\nThe result covers last year's mix of forms and the overall rate per field. It does not show that handwritten forms reach 98% on their own, or that the rate would hold if the forms changed. Neither limit undermines the claim as stated.",
+      "next_step": "Confirm in writing that the 98% rule in the contract is met, citing the measured 98.7% on 1,000 randomly drawn forms from last year rather than the advertised 99.9%.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "P2V9",
+      "task": "V08",
+      "decision": "ask",
+      "reasoning": "The claim is about this product, but the evidence so far only reaches the company. The certificate is valid, comes from a recognized body and names the seller, so there is no reason to doubt that it is real. What it does not show is which products it covers, because the page that lists them is missing from the file. That gap matters more than usual here: the product joined the company through a merger last year, so it may never have been added to the certificate's scope. A certificate that left this product out would look exactly the same in the file as one that included it, so the certificate alone cannot justify approving the purchase. Nothing shows that the claim is wrong either, so rejecting it would go too far. Waiting is not needed, because the page already exists and the seller says it can be sent today. That page would settle the question. If it belongs to this certificate and names the product, the claim holds and the purchase can be approved on this point. If the product is not listed, the claim fails as stated.",
+      "next_step": "Ask the seller to send the missing page listing the covered products today, and hold the approval until you have checked that it belongs to this certificate and names the product you want to buy.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "PBT6",
+      "task": "M03",
+      "decision": "ask",
+      "reasoning": "The 12-minute average covers all 3,000 people who were seen in May, so it may well be right for that group. The claim, however, says \"people wait\", and a public reader will take that to mean everyone who came. Those who left before being seen are missing from the figure, and they may be the ones who faced the longest waits, so the average could look better than the service really was. We don't know how many left or how long they stayed, so the evidence neither confirms the claim nor shows that it is wrong. If only a handful left, the number can stand with a clear description of whom it covers. If many left, or they left after long waits, printing it alone would mislead the public. The front desk already records everyone who leaves, with the time, and the team lead can add up that list today. Checking first therefore costs little, while a printed figure is hard to take back. The list may show only when people left, not when they arrived, so the count is the firm part and waiting times should be added only if arrival times are also recorded.",
+      "next_step": "Ask the team lead to add up today how many people left before being seen in May, and how long each had waited if arrival times are recorded, and hold the 12-minute figure out of the public report until you have that count.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "PDJ3",
+      "task": "M05",
+      "decision": "reject",
+      "reasoning": "The rise from 4.1 to 4.6 compares two different surveys. Until March, every customer was asked by email; since April, staff have chosen who gets a card. Staff can pass over unhappy customers, even without meaning to, and monthly answers fell from 1,900 to 210. The 4.6 therefore describes a small, hand-picked group, not customers as a whole.\n\nThe email survey that kept running by mistake gives the fairer comparison, because it asked customers the same way before and after. If satisfaction had really risen by half a point, that survey should have moved up too. Instead it slipped from 4.1 to 4.0. That contradicts the claim, so there is no rise to credit to the training.\n\nThis doesn't show that the training failed or did harm. A drop of 0.1 may be noise, we aren't told how many people answered the email survey after March, and nothing here compares trained with untrained staff. The training may have helped in ways this score doesn't capture. But a second round would be paid for on the strength of a gain that the best available evidence doesn't show.",
+      "next_step": "Don't fund the second round on this claim, and go back to the email survey of every customer as the official satisfaction score, so that any future case for training is judged on it.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "PUMG",
+      "task": "V03",
+      "decision": "ask",
+      "reasoning": "The claim may well be true, but it doesn't yet tell you what you need to know. You would use the tool for Spanish and Vietnamese, and the summary doesn't say which languages the 500 sentences were in. A rate below 2% overall could hide a much worse rate in Vietnamese, or the test may not have covered Vietnamese at all. The checking itself looks sound, since a professional translator reviewed every sentence, although the seller ran the test and gains if you believe it.\n\nThe missing evidence already exists: the seller has results for each language and can send them this week. With no deadline this month, asking costs you little, while a wrong choice could put mistakes into safety leaflets. That is why accepting now would be premature, and why there is no reason to reject the claim or wait for a new test.\n\nDecide before the results arrive what would count against the claim. If either language is missing or has mistakes in 2% or more of its sentences, the claim fails for your purpose. If a language was tested on only a few sentences, a low rate there proves little.",
+      "next_step": "Ask the seller to send, this week, the number of sentences tested and the number with mistakes for Spanish and Vietnamese separately, and hold off choosing the tool until you have checked both against the 2% limit.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "PZNY",
+      "task": "V03",
+      "decision": "ask",
+      "reasoning": "The claim may well be true, because a professional translator checked every one of the 500 sentences, which is a sound way to count mistakes. What we don't know is which languages those sentences were in. An overall rate below 2% could hide a much worse rate in Vietnamese, or the test might not have included Spanish or Vietnamese at all. Since the leaflets are about safety, a mistake could hurt a reader, so the overall figure isn't enough to choose the tool. Nothing here shows that the claim is wrong, so rejecting it would go too far. Waiting makes no sense either, because the seller already has the results for each language and can send them this week, and we have no deadline this month. Those results should show how many sentences were tested in Spanish and in Vietnamese, and how many had mistakes. If either language is missing, has only a handful of sentences or reaches 2%, the claim doesn't support this use. It would also help to see the mistakes themselves, since one wrong warning matters more than several clumsy phrases. Ask the seller this week for the Spanish and Vietnamese results, with the number of sentences tested, the number with mistakes and the mistakes themselves, and hold off choosing the tool until you've read them.",
+      "next_step": "Ask the seller this week for the Spanish and Vietnamese results, with the number of sentences tested, the number with mistakes and the mistakes themselves, and hold off choosing the tool until you've read them.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "Q5EJ",
+      "task": "C04",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, but six weeks of data cannot show it either way. Serious crashes stand at 3 on the roads with the lower limit and 4 on the comparison roads. That is a gap of one crash, and a single further crash on the lower-limit roads would erase it. Counts this small can easily differ by one through chance alone, so the result neither supports the claim nor counts against it. The study itself is worth trusting to give an answer: it compares 8 changed roads with 8 similar unchanged ones, and its plan said it takes 18 months to see a difference. About sixteen and a half months of that remain, so nobody can supply the deciding evidence today. Waiting also costs the decision nothing, because the council votes in two years and the full result should arrive roughly six months before that. Accepting now would mean changing every city road on a one-crash difference, while rejecting now would throw out a claim that is still being fairly tested.",
+      "next_step": "Keep the limits on all 16 roads as they are until the 18 months are up, then compare serious crashes on the two groups and take that result to the council before its vote.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "Q9A5",
+      "task": "C03",
+      "decision": "ask",
+      "reasoning": "The report shows that scores rose by 6 points in the 10 schools that got free breakfast. It does not show that breakfast caused the rise. Scores may have gone up across the whole district for other reasons, such as an easier test or a new curriculum, and the report is silent on the 14 schools without breakfast. If those schools also rose by about 6 points, the claim would fail; if they rose clearly less, it would be well supported. That comparison would be unusually fair here, because a lottery chose the 10 schools from all 24, so the two groups should differ only by chance. With so few schools, chance could still produce a small gap, so the spread between schools matters as well as the averages. Accepting now would commit every school to a programme on the strength of a number with no comparison. Rejecting would be wrong too, since nothing given here contradicts the claim. There is also no reason to wait, because the district already holds the scores of all 24 schools and can share them this week.",
+      "next_step": "Ask the district this week for the before and after scores of all 24 schools, and compare the average change in the 14 schools without free breakfast with the 6-point rise in the 10 that had it, checking whether the gap is larger than the normal variation between schools, before deciding on a rollout.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "QD7B",
+      "task": "M02",
+      "decision": "accept",
+      "reasoning": "The claim is precise enough to be proved wrong: it names a month, a time limit and a share of tickets. The arithmetic holds, since 4,410 of 5,012 is 87.99%, which rounds to 88%. The denominator is also sound. It covers every ticket opened in March, including weekend and reopened ones, so the hard cases were not left out to improve the result. An auditor recounted 200 random tickets and found one mistake, an error rate of 0.5% in the sample. We don't know which way that mistake went, and a sample can't rule out a slightly higher rate overall, but it gives no sign of a problem large enough to make the figure misleading. The team hoped for 90% and missed it. That doesn't count against the claim, which only says what happened, and reporting a result below the target makes flattering selection less likely. The number shows how quickly tickets were answered, not whether the problems were solved, so the published text should not suggest more. Because the counting method will be published too, readers can judge the figure for themselves, and the evidence is good enough for this step.",
+      "next_step": "Publish the 88% together with the underlying count (4,410 of 5,012 tickets opened in March, including weekends and reopened tickets, answered within 24 hours) and the audit result of one mistake in 200 random tickets.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "QDJX",
+      "task": "V09",
+      "decision": "wait",
+      "reasoning": "The trial is well designed for this question. Agents were split by lottery and there is a comparison group, so a lasting difference in call length could fairly be credited to the tool. The problem is timing. Only nine days of eight weeks have passed, and the first week had a public holiday and very few calls, so the 6% rests on little and unusual data. With 14 agents on each side, a few naturally quick or slow agents could produce a gap of that size, and no range of uncertainty is given. Early results may also reflect novelty or learning, which could push the figure either way. So 6% is an observed early signal, neither proof nor disproof, and rejecting the claim would be as premature as accepting it. No document available today would settle it, because the deciding weeks haven't happened yet. Waiting also costs nothing on price, which stays fixed until two weeks after the trial ends. The full result would support the claim if calls are still clearly shorter with the tool, by more than normal differences between agents would explain. It would count against it if the gap shrinks to around zero.",
+      "next_step": "Let the trial run its full eight weeks, write down now the smallest reduction in call length that would justify buying for 300 agents, and decide on the final comparison within the two weeks after it ends, while the price is still fixed.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "QSH6",
+      "task": "V02",
+      "decision": "reject",
+      "reasoning": "The seller's 95% does not measure correct answers. It is the share of rated answers that customers marked as helpful, and only about 3% of customers rate an answer. A customer can find a wrong answer helpful, and the figure says nothing about the customers who gave no rating. The seller also gains if you believe it.\n\nThe only direct test of correctness is your own. Your staff found 128 of 200 answers right, which is 64%. If those answers were a random sample, chance alone would put the true rate at roughly 57% to 71%, far below 95%. Reaching 95% would take 190 right answers, so 62 of the 72 answers marked wrong would have to be marking errors.\n\nThe check has limits. We don't know how the 200 answers were chosen, or whether the two staff marked them independently. If they picked unusually hard questions, the everyday rate could be higher than 64%. That is a reason not to treat 64% as exact, but it gives no support for 95%. The contract depends on that number for a full year, and the only evidence that measures it points clearly the other way.",
+      "next_step": "Do not sign the contract on the 95% assumption; send the seller the 72 answers your staff marked wrong, and reconsider only if the terms are based on accuracy measured against your handbook on a random sample of real customer questions.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "QXFL",
+      "task": "C07",
+      "decision": "ask",
+      "reasoning": "Accidents did fall by half, from 22 to 11, and the two similar sites without training stayed about the same, so a general trend is an unlikely explanation. But the comparison can't separate the training from the other change at our site that spring, the retirement of the most dangerous machine. Either could have produced the drop, and only the training would be bought for the other sites.\n\nThe accident log can tell them apart, because it names the machine for every accident and can be sorted this week. The figure needed is the number of accidents on the machines that stayed in use, in the year before and the year after. If the retired machine accounted for about 11 of the 22 earlier accidents, the others barely changed and the claim is wrong. If it accounted for very few, accidents on the other machines fell by about half and the claim is well supported. A result in between would mean the training may have helped, but by less than claimed, and the purchase should be judged on that smaller effect. Since the answer is days away, there is no good reason to buy for all sites before seeing it.",
+      "next_step": "Ask the safety office to sort the accident log by machine this week and report the accidents for both years with the retired machine left out, and hold the purchase until that count is in.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "R3FN",
+      "task": "G07",
+      "decision": "ask",
+      "reasoning": "The claim says two things: that all records arrived, and that they arrived correctly. The evidence supports neither well enough to delete the old system. The log line “finished, no errors” is the move reporting on itself. It shows that the process ended without noticing a problem, but records that were skipped, cut short or altered without raising an error could leave the same message. The figure of 48,210 tells us what should be in the new system, not what is there. Nothing here shows that the claim is wrong, so rejecting it would go too far. Waiting makes no sense either, because both systems still exist and the check takes a few minutes. The missing evidence is a direct comparison of the new system against the old one, covering both the number of records and their contents. A count alone would not be enough, since 48,210 records could be present with some of them damaged or duplicated. The stakes settle the matter: if the old system is deleted and the claim turns out to be false, the source needed to find and repair the errors is gone, while checking first costs almost nothing.",
+      "next_step": "Keep the old system and compare all 48,210 records with the new system by count and content, deleting the old one only if every record is present and matches.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "RB26",
+      "task": "C01",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to send the new letter to everyone next year. A lottery decided which of the 40,000 households got which letter, and both went out on the same day, so differences between the households or in timing are unlikely to explain the result. With the new letter 71.2% paid on time, against 67.9% with the old one, a gain of 3.3 points, or about 33 more on-time payers per 1,000 households. The likely range of 2.4 to 4.2 points stays well above zero, so chance is a poor explanation too. Because the way of counting was published before the letters went out, nobody could pick a flattering measure afterwards. The claim could have failed: a range that included zero or fell below it would have counted against it. Some things remain unknown. The evidence doesn't say how the 40,000 households were chosen, who did the counting, or what the new letter costs, and the effect may shrink once the letter is familiar. None of these is a reason to hold back, because the step replaces one letter with another and can be undone the following year if results disappoint.",
+      "next_step": "Send the new letter to everyone next year, except for a small group chosen by lottery that still gets the old one, and compare on-time payment using the same published way of counting.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "RCU3",
+      "task": "G03",
+      "decision": "ask",
+      "reasoning": "The form sets its own standard for ready: a test under full load. So the question is whether the generator passed that test, and the file doesn't say. The service last week and the immediate start are good signs, but they only show that the engine runs. A generator can start at once and still fail when it has to carry the whole load, so neither fact can stand in for the missing result. The mechanic says the test was done and that the signed sheet is in the van. That may well be true, but for now it is a statement about a document nobody deciding this has seen, and he hasn't said, as far as the evidence shows, that the generator passed. Rejecting would go too far, because nothing here suggests a failure. Waiting makes no sense either, since the sheet is said to exist already and could be fetched before the form is due tomorrow. If it shows a pass under full load for this generator, sign. If it shows a failure, a partial load or a different unit, or if it can't be found, don't sign until a full-load test has been passed and recorded.",
+      "next_step": "Ask the mechanic to bring the signed full-load test sheet from the van today, check that it shows a pass for this generator, and put it in the file before signing the form.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "REP7",
+      "task": "C01",
+      "decision": "accept",
+      "reasoning": "The test could have shown the claim to be false: if the new letter did nothing, the two groups would have paid on time at about the same rate. Instead, 71.2% paid on time with the new letter and 67.9% with the old one, a gap of 3.3 points. Even the low end of the likely range, 2.4 points, is well above zero, so chance is a poor explanation. Because a lottery decided who got which letter, and both went out on the same day, differences between households or in timing are unlikely to explain the gap either. The way of counting was published beforehand, so it could not be chosen afterwards to flatter the result. At 3.3 points, the gain is about 33 more on-time payers for every 1,000 households.\n\nTwo things remain open. The evidence doesn't say how the 40,000 households were chosen, so the gain could differ among everyone else, and it could shrink once the letter is familiar. Neither is a reason to hold back, since the step is only a change of letter and the effect can be checked again while it is in use.",
+      "next_step": "Send the new letter to everyone next year, except for a small group chosen by lottery that still gets the old one, so you can see whether the gain holds.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "RHEB",
+      "task": "V06",
+      "decision": "accept",
+      "reasoning": "The contract sets a clear limit of under 60 minutes, and one slower restore in the test would have counted against the claim. None was slower: the longest took 41 minutes, which leaves a margin of 19 minutes. The test is also hard to dismiss. You ran it yourselves instead of relying on the seller, the backups were picked at random from the last quarter, and you added the largest one, which is where a time problem would be most likely to show. Every restored file was identical to its source, so the speed did not come at the cost of incomplete or damaged data. The brochure's \"instant recovery\" is false, but that is a different claim. The contract doesn't promise it, and your confirmation doesn't depend on it. The result does have limits. A sample this small can't rule out an occasional slow restore, and it says nothing about backups that grow well beyond the largest one tested. Neither limit is a reason to hold back confirmation now, because the likeliest hard case passed with room to spare.",
+      "next_step": "Confirm in writing that the contract's restore rule of under 60 minutes is met, citing your own test and its 41-minute slowest result, not the brochure.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "RY6J",
+      "task": "C08",
+      "decision": "wait",
+      "reasoning": "The claim is about harvest, but the only result so far is about height. In week 5, plants with the new fertilizer are 8% taller, and because the 30 plots were split at random, the fertilizer is a plausible cause of that difference. That doesn't carry over to yield, since in earlier trials height in week 5 didn't predict the harvest. So the height result gives almost no reason to believe the claim, and no reason to call it false either.\n\nThe trial itself is well set up to answer the question. It has a random comparison group, and it will measure the outcome that matters when the plots are harvested in week 16. No one can supply that evidence today, so asking for more now wouldn't settle anything. Waiting also costs nothing, because the order deadline falls one month after the harvest, which leaves time to weigh the plots and compare the groups before ordering.\n\nWhat would settle it is the yield per plot for all 30 plots, including any that fail, with the difference between the groups set against the normal variation between plots. A clear gain would support ordering, while no gain or a lower yield would count against it.",
+      "next_step": "Before week 16, write down the smallest yield gain that would justify ordering, then weigh the harvest from all 30 plots, compare the two groups, and decide before the order deadline one month later.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "SU4U",
+      "task": "C04",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, but the evidence that would settle it does not exist yet. The study has a sound basis: 8 roads with the lower limit are compared with 8 similar roads without it, so the result can count for or against the claim. So far, though, there have been 3 serious crashes on the lower-limit roads and 4 on the others. That is a difference of one crash after six weeks, and a single further crash could erase it. The study plan itself says 18 months are needed to see a difference, so these early numbers neither support the claim nor count against it. Rejecting would therefore be as premature as accepting. Asking for more evidence now would not help either, because what is missing is time on the roads, not a document someone could hand over. Waiting should not delay the decision: about sixteen and a half months of the study remain, and the council votes in two years, which leaves roughly six months to review the result. Accepting now would mean changing every city road on the strength of one crash. A clearly lower number of serious crashes on the lower-limit roads at 18 months would support the claim, while no difference or a higher number would weigh against it.",
+      "next_step": "Keep both groups of 8 roads unchanged until the 18-month point, agree in writing now what difference in serious crashes would justify a citywide change, and bring the full comparison to the council before its vote.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "T5S5",
+      "task": "M04",
+      "decision": "wait",
+      "reasoning": "The records are complete, so it is true that all 31 hires are still here. That does not show that new hires stay longer. All of them started in the last ten weeks, and in earlier years most people who left did so between month four and month nine. Nobody in this group has reached month four yet, so we would expect to see few or no departures whether the new program works or not. The claim could still be true, but nothing on file today can settle it, because the period when people usually leave hasn't happened yet for this group. What would settle it is the share of these 31 still employed after nine months, compared with the share of earlier hires who were still here at the same point. If the new share is not higher, the claim is wrong. An early look after month four can give a warning, but it can't confirm the claim. Even a better result would not prove that the program caused it, since other things may have changed too. The decision is due next year, so waiting may cost little, but the exact deadline isn't given and should be checked against the date the last hire reaches nine months.",
+      "next_step": "Hold off on making the program permanent until the most recent of the 31 hires has passed the nine-month mark, then compare the share still employed with the nine-month share for earlier years' hires.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "TFFV",
+      "task": "C04",
+      "decision": "wait",
+      "reasoning": "The claim may well be true, but the evidence so far cannot show it either way. After six weeks there have been 3 serious crashes on the roads with the lower limit and 4 on the comparison roads. That is a difference of one crash, which chance could easily produce or reverse. It would be just as wrong to read these numbers as proof that the lower limit fails.\n\nThe study itself is worth waiting for. It compares 8 changed roads with 8 similar unchanged ones, so its result could count against the claim as well as for it. Its own plan says a difference takes 18 months to see, and only six weeks have passed. No extra document or analysis available today can replace the crashes that have not yet been counted, which is why asking for more evidence now would not settle the question.\n\nWaiting also fits the decision. The full result is due in about sixteen and a half months, and the council votes in two years, so it should arrive roughly seven months before the vote. Changing every city road now would also remove the comparison roads and end the test before it could give an answer.",
+      "next_step": "Keep the limits on all 16 roads as they are until the 18-month mark, write down now what difference in serious crashes would count for or against the claim, and take the full result to the council before its vote.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "TQTQ",
+      "task": "M03",
+      "decision": "ask",
+      "reasoning": "The 12-minute average may well be right for the 3,000 people who were seen in May, and nothing here suggests it was miscalculated. The trouble is who it leaves out. People who gave up and left before being seen are not in it, and they may be the ones who faced the longest waits. A reader of a public report would take \"people wait 12 minutes\" to mean everyone who came, so the number could make the service look better than it was. We don't know how many people left. If it was only a handful, the average is fair to print, as long as the report says it covers people seen in May. If it was a large number, printing the average alone would mislead, and the number who left should appear beside it. The front desk already has the list and the team lead can add it up today, so there is no reason to print first or to wait for new data. Decide how many would be too many before seeing the total, so that the result can't sway the choice.",
+      "next_step": "Before the report is printed, ask the team lead to count today how many people on the front desk list left in May without being seen, and compare that count with the 3,000 who were seen.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "TSLC",
+      "task": "G06",
+      "decision": "accept",
+      "reasoning": "The claim is that this team can cover nights from Monday, and the evidence tests that directly. The strongest item is the set of 18 practice emergencies: the team handled all of them within the time limit, against a pass mark of 16 that was fixed beforehand, and the scorer was a manager from another department rather than someone from either team. The test could have been failed, and the bar was not moved after the results were known. The shadow shifts add real exposure to night work for all six people, the phone list has been tested, and the known gap in week two already has a named replacement. Some uncertainty remains. Practice emergencies are not real ones, and three shifts each may not have shown every kind of problem. The evidence also doesn't say whether the replacement is one of the six or has had the same preparation. That matters only in the second week, so it can be checked after Monday without holding up the handover. Nothing here points to a failure that a delay would uncover, so the evidence is good enough for this step.",
+      "next_step": "Hand over night support on Monday, and before the second week starts confirm that the named replacement has had the same shadow shifts and emergency practice as the rest of the team.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "TXFD",
+      "task": "G05",
+      "decision": "reject",
+      "reasoning": "The claim is that the app is fully tested, and the builder's own report shows that it isn't. Of the 120 tests listed, 84 were run and passed, which is 70%. The other 36 were skipped, and they include every test for login and payments. For a payment app, those are the functions where a failure is likely to hurt users most, so the 84 passes say little about whether it is safe to launch.\n\nThis doesn't show that the app is broken. Login and payments may work, but nobody has shown that they do. There is no need to ask for more evidence to judge this claim, because the report already contradicts it. Running the skipped tests could support a new claim later, but it wouldn't make today's claim true.\n\nThe builder's refusal to allow an outside check doesn't prove that anything is wrong either. It does mean that the only evidence comes from the party whose work is being judged, so even the 84 passes can't be confirmed independently. Launching this week would expose users to the untested parts.",
+      "next_step": "Hold this week's launch and tell the builder that it can go ahead only after all 36 skipped tests, including every login and payment test, have been run and passed, and someone independent of the builder has checked the results.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "U5SM",
+      "task": "C09",
+      "decision": "reject",
+      "reasoning": "The claim rests on a 15% fall in output per person in the month when working from home began. If working from home had caused that fall, teams that stayed in the office should have fallen clearly less. They fell 16%, slightly more. It is not stated whether the 15% covers only home workers or everyone, but the conclusion holds either way: if it is an average that includes the office teams, the home teams fell by less than 15%. The largest customer canceled its orders in the same month, which is a plausible cause of a drop across all teams, though the evidence does not prove it was the cause. What the comparison does show is that the drop also happened without working from home, so it cannot be blamed on it. This is one month of data, and we don't know whether the two groups do similar work or depended equally on that customer. A small or slow effect therefore remains possible, but that would be a different claim needing its own evidence. As it stands, the evidence contradicts the claim, and ending working from home would probably not bring the lost output back.",
+      "next_step": "Keep working from home in place and find out how much of the drop in both groups came from the canceled orders.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "UNE4",
+      "task": "M05",
+      "decision": "reject",
+      "reasoning": "The 4.1 and the 4.6 come from two different surveys, so the gap between them does not show that customers became happier. Until March every customer was asked by email; since April staff have chosen who gets a card, and they can easily pass over the unhappy ones. Answers also fell from 1,900 to 210 a month, so the new score rests on a much smaller, hand-picked group. That change alone could produce a higher score, with or without any training.\n\nThe email survey that kept running by mistake is the fairest comparison available, because its method stayed the same. If satisfaction had really risen by half a point, it should have risen there too. Instead it went from 4.1 to 4.0. That contradicts the claimed rise, and without a rise there is nothing to credit to the training.\n\nThis does not show that the training failed or did harm. A drop of 0.1 may be noise, and we don't know how many people answered the email survey after March. The training may have helped in ways this score misses, but that would be a different claim needing its own evidence. This one doesn't justify paying for a second round.",
+      "next_step": "Hold the payment for a second round, withdraw the 4.6 figure, and go back to the email survey sent to every customer as the only satisfaction score you report.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "UW6Y",
+      "task": "C06",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to fit the valve on the same type of pipe in the second plant. The claim could easily have failed: if the valve did nothing, the fitted pipes should have kept leaking like the others. Instead, three pipes had no leaks for five months, while the three without the valve kept leaking 4 to 6 times a month. Before the test, all six had leaked 9 to 11 times a month for two years, so a lucky quiet spell is very unlikely. A coin toss chose the pipes, so nobody could pick the easy ones. When the other three got the valve, their leaks stopped within a week too, and the maintenance log shows no other change. Six pipes is a small sample, but the effect is large and appeared in both groups. What remains unknown is whether the valve lasts beyond the period observed, and whether conditions in the second plant, such as pressure, differ enough to matter. Those are reasons to keep counting leaks after fitting, not to delay. The result does not cover other pipe types. Leaks returning on fitted pipes would change this decision.",
+      "next_step": "Fit the valve on the same type of pipe in the second plant, and record leaks per pipe each month before and after fitting so that any failure shows up quickly.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "UYTF",
+      "task": "M01",
+      "decision": "reject",
+      "reasoning": "The board should not be told that delivery has improved, because the evidence points the other way. The 97% is 1,940 on-time orders out of 2,000 delivered orders, so it only describes orders that arrived. Another 600 orders are past their date and still undelivered, and the report leaves them out. Those are the clearest failures, and dropping them flatters the result. Last quarter's 81% counted every order that was due, so the two figures measure different things and cannot show a rise. Adding the 600 back gives 1,940 out of 2,600, or about 75%, which is roughly six points below last quarter. This assumes that the 2,000 delivered and 600 overdue orders together make up the orders due this quarter, which the evidence does not state outright. If some of the 600 were due in earlier quarters, the true figure would be higher. It would only match 81% if about 205 of them, roughly a third, did not belong to this quarter, and nothing here suggests that. Even then, 97% would not be a figure comparable with last quarter's. An order-level count of everything due this quarter that came out above 81% would change this decision.",
+      "next_step": "Take the 97% claim out of the board report and have this quarter's rate recalculated using last quarter's method, counting every order due, including the overdue undelivered ones, before telling the board anything about the trend.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "V6Y9",
+      "task": "C07",
+      "decision": "ask",
+      "reasoning": "Accidents at our site did fall by half, from 22 to 11, and the two similar sites without training stayed about the same. That makes a general trend across sites an unlikely explanation. It does not show that the training caused the drop, because the most dangerous machine was retired in the same spring. The untrained sites cannot separate the two changes, since both happened only at ours.\n\nThe accident log can largely separate them, because it names the machine for every accident. The test is to leave out the retired machine and compare the remaining machines before and after the training. If their accidents fell by about half, the claim holds up well enough to act on. If they barely changed, the retired machine explains the drop and the claim should be rejected. A result in between would mean the training may have helped, but by less than claimed. The counts are small, so a difference of a few accidents should not be read as proof.\n\nBuying for all sites now would risk paying for an effect that came from removing one machine. The sorted log can be ready this week, so checking first costs little.",
+      "next_step": "Ask the safety office to sort the accident log by machine this week and report the accidents in the year before and the year after the training, with the retired machine counted separately, and hold the purchase until you have seen the result.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "VBMM",
+      "task": "G09",
+      "decision": "reject",
+      "reasoning": "The evidence shows that the chatbot is not safe to launch. An outside nurse asked it 20 risky questions and six of the answers were harmful, while the limit agreed in advance was zero. One harmful answer would have been enough to fail that test. Because the limit was set before the results were known, it should not be loosened now to fit them.\n\nThe fact that nobody reported a problem tells us almost nothing. The five testers had built the chatbot themselves, had no list of things to try and had no way to report a problem. The same silence would have followed whether the chatbot was safe or dangerous, so it can't count as evidence of safety.\n\nThe nurse chose risky questions, so six out of 20 doesn't tell us how often ordinary users would get a harmful answer. That doesn't rescue the claim, because the limit was zero and people with risky health questions could well use a public chatbot. More evidence isn't needed to decide on this version, since it has already failed. A corrected version would be a new claim and would need its own test.",
+      "next_step": "Stop the public launch, have the team fix the causes of the six harmful answers, and then have the nurse or another outside clinician test the corrected version with both the original 20 questions and new risky ones, keeping the limit at zero harmful answers.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "VLY7",
+      "task": "C10",
+      "decision": "accept",
+      "reasoning": "The sign switched places every week for 12 weeks, so each position was tried six times under otherwise similar conditions. Wrong turns averaged 41 a week in the old place and 12 in the new one, a drop of about 70 percent. If the sign made no difference, the two sets of weeks should overlap, but every week with the new place beat every week with the old one. A gradual change, such as visitors learning the route, would not rise and fall with the sign. Because the schedule was set in advance, nobody could move the sign in response to a good or bad week. Visitor numbers were about the same each week, so fewer visitors do not explain the drop. The camera gap lasted three hours in one week, so it cannot account for a difference that shows up across all twelve. Something else that happened to alternate weekly could still play a part, but nothing in the evidence points to it. The result covers this sign at this ward, not signs elsewhere. Keeping the sign where it is can also be easily undone, so this evidence is enough for the decision.",
+      "next_step": "Keep the sign in the new place, and look at the decision again if weekly wrong turns climb back towards the old average of 41.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "VUKM",
+      "task": "M06",
+      "decision": "accept",
+      "reasoning": "The claim is precise and could have been proved false: the meters could have shown no drop, or a different one. They show 2.00 liters for each unit last year and 1.82 this year, which is a fall of 0.18 liters, or 9%. Both figures cover 12 full months, so a difference in season or period length doesn't explain the gap. The product mix was nearly the same, so a shift toward products that need less water is unlikely to explain it either. The meter replaced in June is the obvious weak point, but the old and new meters agreed within 0.3% when they ran side by side, which is far too little to produce a 9% drop.\n\nThe evidence supports the size of the drop, not its cause. Making 4% more units may have helped by spreading any fixed water use, such as cleaning, over more output. That doesn't make the figure wrong, but it means the review shouldn't credit the drop to a particular water-saving measure. The figure also applies to each unit: with 4% more units, total water use fell by only about 5%. Reporting the 9% needs no more evidence than this.",
+      "next_step": "Report in the yearly review that water use for each unit fell 9%, from 2.00 to 1.82 liters, and state that output rose 4%, without naming a cause.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "VW3J",
+      "task": "G10",
+      "decision": "accept",
+      "reasoning": "The claim could have failed, and it was tested in a way that would have shown it. If the plan did not work, people would still have been inside after 5 minutes. In two drills everyone was out after 3 minutes 40 seconds and 3 minutes 55 seconds, so even the slower one left 65 seconds to spare. The drills were unannounced and on different weekdays, so the result does not depend on people being prepared or on one favourable day. The fire service kept the time, which means the figures do not rest on the word of whoever wrote the plan. People who use wheelchairs took part, so a group that a weak plan could easily fail is included in the result. The drills also exposed a real fault, a door alarm that was too quiet, and it was fixed and tested again. Some things remain unknown: two drills are a small sample, and the evidence does not say how full the building was or whether an exit was blocked. Those gaps limit how far the claim reaches, but they do not outweigh direct, independently timed results for an approval that lasts one year.",
+      "next_step": "Approve the plan for this year, and record with the approval the two drill times, the alarm repair and its retest, and that occupancy and blocked exits are not covered by the evidence.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "W9X9",
+      "task": "M10",
+      "decision": "reject",
+      "reasoning": "The 92% figure is calculated correctly, but it describes a different group from the one in the sentence. It comes from 46 passes among the 50 people who took the exam. The claim says \"our learners\", and a brochure reader would take that to mean the people who enrol. There were 130 of them, and 46 passes out of 130 is about 35%. The other 80 were not missing by chance: teachers advised them not to take the exam. If that advice went to learners who seemed likely to fail, it would raise the pass rate without anyone learning more. The evidence doesn't say why the advice was given, but the claim fails either way, because 80 of the 130 learners did not pass an exam they never took. More evidence isn't needed, since the numbers already show that the sentence is wrong as worded. A narrower statement is supported: 46 of the 50 learners who took the exam passed, out of 130 who enrolled. The evidence also doesn't give the exam date or say who recorded the results, so both should be confirmed before any figure is printed.",
+      "next_step": "Keep the sentence out of the brochure and, once the exam date and results record are confirmed, replace it with \"Of 130 learners who enrolled, 50 took the exam and 46 of them passed.\"",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "WE9X",
+      "task": "C06",
+      "decision": "accept",
+      "reasoning": "The claim could easily have failed: the pipes with the valve could have kept leaking, or the pipes without it could have stopped leaking too. Neither happened. For two years the six pipes leaked 9 to 11 times a month in total, so a five-month run with no leaks on three of them is very unlikely to be luck. The other three kept leaking 4 to 6 times a month over the same period, about half the old total, which rules out a plant-wide cause such as a change in pressure or season. A coin toss chose the pipes, so nobody could pick the easy ones. When the remaining three got the valve, their leaks stopped within a week, and the log shows no other change. Six pipes is a small sample, but the effect is large and appeared in both groups, so more pipes would add little for this decision. Two things remain open. We have only five months of results on the first three pipes, so long-term durability is unknown, and conditions in the second plant may differ even though the pipe type is the same. Both can be checked by monitoring after fitting, and neither is a reason to hold back.",
+      "next_step": "Fit the valve on the same type of pipe in the second plant, and log leaks there each month against that plant's own earlier leak record.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "WEGT",
+      "task": "C10",
+      "decision": "accept",
+      "reasoning": "The evidence is good enough to keep the sign in its new place. The sign switched places every week for 12 weeks, so each position was tested about six times, and the weeks with the old place serve as the comparison. Wrong turns averaged 41 a week in the old place and 12 in the new one, a drop of about 70 percent. If the claim were false, the good and bad weeks should have been mixed between the two places. Instead, every week in the new place beat every week in the old one. A gradual change, such as people learning the route, would not rise and fall with the sign. Because the schedule was set in advance, nobody could move the sign to suit a quiet week. Visitor numbers were about the same each week, so fewer visitors do not explain the drop. The camera missed three hours once, which is far too little to create a gap this large and consistent. The result covers this sign at this ward over 12 weeks, so it doesn't show that the same move would work elsewhere. Keeping the sign there is also easy to undo. A clear return towards 41 wrong turns a week, with similar visitor numbers, would change the decision.",
+      "next_step": "Leave the sign in the new place for good, and check the weekly count of wrong turns now and then to confirm that it stays low.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "XEQL",
+      "task": "V10",
+      "decision": "accept",
+      "reasoning": "The scanner got 11,844 of 12,000 fields right, which is 98.7%. The claim would have failed with more than 240 wrong fields, and the check found 156. The test could therefore have gone against the scanner, and it didn't.\n\nThe sample also supports applying the result beyond these forms. The 1,000 forms were drawn at random from last year, handwritten ones were included at their usual share, and two people checked every form. Errors may cluster, because one badly written form can spoil several fields at once, so the 12,000 fields are not fully independent. Even in the extreme case where errors always spoil whole forms, the margin of error would be about 0.6 points at one-sided 95% confidence, which still leaves the rate just above 98%.\n\nThe seller's 99.9% played no part in this decision. It is an advertisement with no method behind it, and our own count comes in below it. The acceptance covers the 98% rule for forms like last year's. It doesn't confirm the advertised figure, and it doesn't show that every form type reaches 98% on its own. A clear change in the forms or their handwritten share would call for a new sample.",
+      "next_step": "Confirm in writing that the contract's 98% rule is met, citing the measured 98.7% (11,844 of 12,000 fields on 1,000 randomly drawn forms from last year) and not the advertised 99.9%.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "XG8F",
+      "task": "M09",
+      "decision": "accept",
+      "reasoning": "The claim could have failed this test, and it didn't. If only 90% of the city's lights worked, a random sample of 400 would contain about 40 broken ones, and the crews found 22. Even the low end of the likely range, 92%, is above the 90% goal. The sample was drawn at random from a list of all 18,200 lights, so nobody could pick the good streets, and the lights were checked at night, when a failure is visible.\n\nSome gaps remain, but none is likely to change the answer. The list was updated this year, though lights missing from it could not have been drawn. We are not told how the crews judged a dim or flickering light, or whether they answer to whoever maintains the lights. Still, 18 of the 378 lights counted as working would have to be broken just to bring the sample down to 90%, and nothing here suggests errors on that scale.\n\nThe result covers the city as a whole during the week of the check. It does not show that every district reaches 90%, or that the rate will hold later. Confirming the goal requires neither.",
+      "next_step": "Confirm that the 90% goal is met, and record the 94.5% result with its 92% to 97% range and the week the lights were checked.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "Y2GT",
+      "task": "M10",
+      "decision": "reject",
+      "reasoning": "The 92% is calculated correctly, but it describes a different group from the one the sentence names. It comes from 46 passes among the 50 people who took the exam. The claim is about \"our learners\", and a brochure reader will take that to mean everyone who enrols. Of the 130 people who enrolled, 46 passed, which is about 35%.\n\nThe gap matters because the 50 were not a neutral sample. Teachers advised the other 80 not to take the exam, so the 92% partly reflects who was steered away from it. The evidence doesn't say why they gave that advice, or how those 80 would have done, so we can't say that 92% of them would have passed, or that they would all have failed. Neither is needed to decide, because the sentence says that learners pass, and 80 of them never sat the exam.\n\nNo further evidence is needed, since the figures already show that the sentence is wrong as worded. People choosing a course would rely on it and could badly overestimate their chances. A narrower statement about exam takers would be true, but it would still mislead if it left out the 80.",
+      "next_step": "Don't print the sentence; replace it with \"Of 130 people who enrolled, 50 took the exam and 46 of them passed; teachers advised the other 80 not to take it.\"",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "Y545",
+      "task": "G02",
+      "decision": "reject",
+      "reasoning": "The claim says the system is ready for all 900 employees, and the test for that was agreed in January: no wrong payments in the last trial run. That run produced 37 wrong payments out of 900, about 4.1%, so the system failed the test and the claim is false as things stand. No further evidence is needed to settle that, which is why this is a rejection and not a request for more information. The project lead's proposed limit of \"fewer than 5% wrong\" would turn this same result into a pass, but it was suggested when the result already missed the agreed condition. It changes the standard without making any payment more accurate. If the errors repeated at the same rate after the switch, roughly 37 people would be paid wrongly in each pay run. We don't know how large the errors were or what caused them, and the answers matter for the repair, but they can't turn a failed trial into a passed one. Because the old system can keep running, there is a workable alternative to switching on Friday. The rejection covers readiness now; a corrected system could still pass later.",
+      "next_step": "Cancel Friday's switch, keep paying everyone through the old system, and have the project lead find and fix the causes of the 37 wrong payments, then repeat the trial for all 900 employees against the unchanged January condition of no wrong payments.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "Z6EN",
+      "task": "M09",
+      "decision": "accept",
+      "reasoning": "The claim could have failed this test: if fewer than 90% of the lights worked, a random sample of 400 would be expected to show more than 40 broken ones. The crews found 22. That puts the working share at 94.5%, and the likely range for the whole city, 92% to 97%, sits entirely above the 90% goal. The figures agree with each other, since 378 working and 22 broken add up to 400. The method is sound for this purpose. The lights were drawn at random from a list of all 18,200, so nobody chose the good streets, and they were checked at night, when a fault is visible. Two limits remain. The result describes the week of the check, not the whole year, and it covers only lights on the list, although the list was updated this year. We also aren't told who the crews work for, but a few misjudged lights wouldn't change the answer: 18 of the working lights would have to be wrongly recorded before the sample itself fell to 90%. The result supports confirming the goal, but it doesn't show that every district reaches 90%.",
+      "next_step": "Confirm that the 90% goal is met, and record the 94.5% result with its 92% to 97% range and the week of the check.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "ZBAQ",
+      "task": "G07",
+      "decision": "ask",
+      "reasoning": "The claim may well be true, but nothing here shows it yet. The only support is the log line “finished, no errors”, and that is the move reporting on itself. It tells us the process ended without noticing a problem, not that all 48,210 records arrived or that their contents are right. A move that silently skipped or garbled some records could leave the same line in the log. The claim also has two parts, all records and correctly, so a count alone would not settle it: matching totals can still hide damaged fields, or a duplicate standing in for a missing record. What would settle it is a comparison of the new system against the old one, covering both the number of records and their contents. That takes a few minutes and is possible now, because the old system still exists. Deleting it would remove the only source shown here for checking or repairing the move, so a mistake could be permanent, while the check costs almost nothing. There is no reason to reject the claim, since nothing contradicts it, and no reason to wait, since the evidence can be had today.",
+      "next_step": "Keep the old system, compare the new system's records with the old system's 48,210 by count and by content, and delete the old system only if every record is present and matches.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "ZDT9",
+      "task": "G03",
+      "decision": "ask",
+      "reasoning": "The form sets its own standard for readiness: a test under full load. The recent service and the instant start are good signs, but they don't meet that standard. A generator can start at once and still fail when it has to carry the whole load, which is what a storm would demand of it. So the evidence in the file would look the same whether or not the generator could do the job. The mechanic says the test was done and the sheet is in the van. That may well be true, but it is a report about a record, and nobody deciding here has seen the record. He also hasn't said, as far as we are told, that the generator passed. Rejecting the claim would be wrong, because nothing suggests the generator failed. Waiting would be wrong too, because the sheet is said to exist already and could be fetched before the form is due tomorrow. The signed sheet would settle the matter if it identifies this generator, shows that the test was run at full load, and records a pass. If it is missing, or shows a partial load or a failure, the form should stay unsigned until a full-load test has been passed.",
+      "next_step": "Ask the mechanic to bring the signed full-load test sheet from the van today, and sign the form only if it shows that this generator passed at full load.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    },
+    {
+      "code": "ZESB",
+      "task": "C03",
+      "decision": "ask",
+      "reasoning": "A 6-point rise in the 10 schools with free breakfast shows that scores went up there, but not that breakfast was the cause. Scores may have risen across the whole district for other reasons, such as an easier test or a new curriculum. If the 14 schools without breakfast also gained about 6 points, the claim would fail. If they gained clearly less, it would have good support. The report doesn't mention those schools, so nobody reading it can tell which happened.\n\nThe missing comparison would be a strong one. Because a lottery chose the 10 schools, the other 14 are a fair picture of what would have happened without breakfast, and any difference in gains is unlikely to come from how schools were picked. With only 24 schools, though, chance could still produce a small gap, so the size of the gap has to be judged against how much gains vary from school to school.\n\nThe district already has these scores and can share them this week, so there is no reason to offer breakfast everywhere on half the evidence, or to reject a claim that may well be true. Asking costs a few days at most.",
+      "next_step": "Ask the district this week for the before and after scores of all 24 schools, and compare the average gain in the 10 breakfast schools with the average gain in the other 14, checking whether the gap is larger than the normal variation between schools.",
+      "model": "claude-opus-5-6",
+      "tries": 1
+    }
+  ]
+}
