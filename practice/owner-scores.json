@@ -1,0 +1,82 @@
+[
+  {
+    "code": "7Z64",
+    "claim": 15,
+    "proof": 20,
+    "numbers": 20,
+    "sources": 15,
+    "uncertainty": 5,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "2WNR",
+    "claim": 20,
+    "proof": 15,
+    "numbers": 20,
+    "sources": 11,
+    "uncertainty": 5,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "Y76D",
+    "claim": 15,
+    "proof": 15,
+    "numbers": 20,
+    "sources": 15,
+    "uncertainty": 5,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "T6CD",
+    "claim": 20,
+    "proof": 20,
+    "numbers": 20,
+    "sources": 11,
+    "uncertainty": 8,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "JL6V",
+    "claim": 20,
+    "proof": 15,
+    "numbers": 10,
+    "sources": 0,
+    "uncertainty": 5,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "Z867",
+    "claim": 20,
+    "proof": 20,
+    "numbers": 20,
+    "sources": 15,
+    "uncertainty": 10,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "CE2P",
+    "claim": 20,
+    "proof": 20,
+    "numbers": 15,
+    "sources": 4,
+    "uncertainty": 8,
+    "decision": 15,
+    "auto_fail": []
+  },
+  {
+    "code": "7D9L",
+    "claim": 20,
+    "proof": 20,
+    "numbers": 20,
+    "sources": 11,
+    "uncertainty": 10,
+    "decision": 15,
+    "auto_fail": []
+  }
+]

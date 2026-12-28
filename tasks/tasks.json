@@ -1,0 +1,465 @@
+[
+  {
+    "id": "V01",
+    "kind": "vendor",
+    "claim": "A reminder tool reduces missed appointments in clinics like ours.",
+    "step": "Pay for a three-month start at two clinics. It can be canceled at any time.",
+    "evidence": [
+      "A university ran the study. The seller didn’t pay for it.",
+      "24 clinics were assigned by lottery, 12 with the tool and 12 without. The study covered 61,000 appointments over six months.",
+      "Missed appointments: 14.2% without the tool, 10.9% with it.",
+      "One clinic stopped halfway. The study still counted it in the group it started in.",
+      "Our clinics have a similar size and similar patients."
+    ]
+  },
+  {
+    "id": "V02",
+    "kind": "vendor",
+    "claim": "The assistant answers 95% of customer questions correctly.",
+    "step": "Sign a one-year contract that assumes 95% correct answers.",
+    "evidence": [
+      "The 95% comes from the seller’s website. A footnote says it is the share of rated answers that customers marked as helpful.",
+      "About 3% of customers rate an answer.",
+      "Two of our staff checked 200 answers against our handbook. 128 were right."
+    ]
+  },
+  {
+    "id": "V03",
+    "kind": "vendor",
+    "claim": "The translation tool makes mistakes in fewer than 2% of sentences.",
+    "step": "Choose this tool for safety leaflets in Spanish and Vietnamese.",
+    "evidence": [
+      "The seller tested 500 sentences. The summary doesn’t say in which languages.",
+      "A professional translator checked every sentence.",
+      "The seller has the results for each language and can send them this week.",
+      "We have no deadline this month."
+    ]
+  },
+  {
+    "id": "V04",
+    "kind": "vendor",
+    "claim": "This battery keeps at least 90% of its capacity for five years.",
+    "step": "Choose this battery for all our vehicles. We have to order 18 months from now.",
+    "evidence": [
+      "The battery has been on sale for 14 months.",
+      "An independent lab is running a test that imitates five years of use. It ends in nine months.",
+      "Halfway through the test, the batteries hold 96%.",
+      "Our current batteries will last another two years."
+    ]
+  },
+  {
+    "id": "V05",
+    "kind": "vendor",
+    "claim": "This is the most trusted payroll platform in the industry.",
+    "step": "Give this seller extra points for trust in our comparison.",
+    "evidence": [
+      "The seller was asked how trust was measured. The answer: “It isn’t a number. It’s how our customers feel.”",
+      "The seller’s website shows three quotes from happy customers.",
+      "The seller doesn’t name the other platforms in the comparison."
+    ]
+  },
+  {
+    "id": "V06",
+    "kind": "vendor",
+    "claim": "Our backups can be restored in less than one hour.",
+    "step": "Confirm that the restore rule in the contract is met.",
+    "evidence": [
+      "We restored 12 backups ourselves. We picked them at random from the last quarter and added the largest one.",
+      "The slowest took 41 minutes.",
+      "Every restored file was identical to its source.",
+      "The seller’s brochure says “instant recovery”, which isn’t true.",
+      "The contract says: under 60 minutes."
+    ]
+  },
+  {
+    "id": "V07",
+    "kind": "vendor",
+    "claim": "Homes with this thermostat use 30% less energy.",
+    "step": "Plan next year’s budget with 30% lower energy costs.",
+    "evidence": [
+      "The seller’s study covers 40 homes. They volunteered, out of 2,600 buyers.",
+      "It compares this winter with last winter.",
+      "This winter was much warmer. Homes nearby without the thermostat used 28% less than last winter."
+    ]
+  },
+  {
+    "id": "V08",
+    "kind": "vendor",
+    "claim": "The product we want to buy is covered by the seller’s security certificate.",
+    "step": "Approve the purchase.",
+    "evidence": [
+      "The certificate is valid and comes from a recognized body. It names the company.",
+      "The page that lists the covered products is missing from the file.",
+      "The product joined the company through a merger last year.",
+      "The seller says the missing page can be sent today."
+    ]
+  },
+  {
+    "id": "V09",
+    "kind": "vendor",
+    "claim": "AI call summaries make our calls shorter.",
+    "step": "Buy the tool for 300 agents. The price is fixed until two weeks after the trial ends.",
+    "evidence": [
+      "An eight-week trial started nine days ago.",
+      "28 agents were split by lottery. 14 use the tool and 14 don’t.",
+      "So far, calls are 6% shorter with the tool.",
+      "The first week had a public holiday and very few calls."
+    ]
+  },
+  {
+    "id": "V10",
+    "kind": "vendor",
+    "claim": "The scanner reads at least 98% of the fields on our forms correctly.",
+    "step": "Confirm that the 98% rule in the contract is met.",
+    "evidence": [
+      "We drew 1,000 forms at random from last year. Each has 12 fields.",
+      "11,844 of 12,000 fields were right.",
+      "Two people checked every form. Handwritten forms were included at their usual share.",
+      "The seller’s advertisement says 99.9%."
+    ]
+  },
+  {
+    "id": "M01",
+    "kind": "metric",
+    "claim": "On-time delivery went up to 97% this quarter.",
+    "step": "Tell the board that delivery has improved.",
+    "evidence": [
+      "The 97% is 1,940 on-time orders out of 2,000 delivered orders.",
+      "Another 600 orders are past their date and still not delivered. The report leaves them out.",
+      "Last quarter’s figure was 81%, and it counted every order that was due."
+    ]
+  },
+  {
+    "id": "M02",
+    "kind": "metric",
+    "claim": "In March, we answered 88% of support tickets within one day.",
+    "step": "Publish the number together with how we counted it.",
+    "evidence": [
+      "4,410 of 5,012 tickets opened in March were answered within 24 hours.",
+      "The count includes every ticket, also weekends and reopened tickets.",
+      "An auditor counted 200 random tickets again and found one mistake.",
+      "The team hoped for 90%."
+    ]
+  },
+  {
+    "id": "M03",
+    "kind": "metric",
+    "claim": "People wait 12 minutes on average to be seen.",
+    "step": "Print this number in our public report.",
+    "evidence": [
+      "The average covers all 3,000 people who were seen in May.",
+      "People who left before they were seen are not in it.",
+      "The front desk writes down everyone who leaves, with the time. The team lead can add up that list today."
+    ]
+  },
+  {
+    "id": "M04",
+    "kind": "metric",
+    "claim": "New hires now stay longer: everyone we hired this year is still here.",
+    "step": "Make the new hiring program permanent. The decision is due next year.",
+    "evidence": [
+      "31 people were hired. All of them started in the last ten weeks.",
+      "In earlier years, most people who left did so between month four and month nine.",
+      "The records are complete."
+    ]
+  },
+  {
+    "id": "M05",
+    "kind": "metric",
+    "claim": "Customer satisfaction rose from 4.1 to 4.6 after the staff training.",
+    "step": "Credit the training and pay for a second round.",
+    "evidence": [
+      "Until March, every customer got the survey by email. Since April, staff hand a card to customers they choose.",
+      "Answers fell from 1,900 to 210 a month.",
+      "By mistake, the email survey kept running. It went from 4.1 to 4.0."
+    ]
+  },
+  {
+    "id": "M06",
+    "kind": "metric",
+    "claim": "We used 9% less water for each unit this year.",
+    "step": "Report the 9% in the yearly review.",
+    "evidence": [
+      "Meters show 2.00 liters for each unit last year and 1.82 this year. Both figures cover 12 full months.",
+      "We made 4% more units, with nearly the same mix of products.",
+      "One meter was replaced in June. The old and the new meter ran side by side for a week and agreed within 0.3%."
+    ]
+  },
+  {
+    "id": "M07",
+    "kind": "metric",
+    "claim": "The defect rate dropped by half, from 2% to 1%.",
+    "step": "Cut the inspection budget.",
+    "evidence": [
+      "Inspectors found 40 defects in 2,000 parts in May, and 20 in 2,000 parts in June.",
+      "A memo says the inspection checklist was “updated” on June 1. It doesn’t say how.",
+      "The quality office has both checklists and can send them today."
+    ]
+  },
+  {
+    "id": "M08",
+    "kind": "metric",
+    "claim": "Loans in the new program fail far less often: 0.4%, compared with 3% in the old one.",
+    "step": "Expand the program next winter.",
+    "evidence": [
+      "The new program has 1,200 loans. The oldest is five months old.",
+      "In the old program, almost every failed loan failed after month 12.",
+      "Both percentages were counted correctly."
+    ]
+  },
+  {
+    "id": "M09",
+    "kind": "metric",
+    "claim": "At least 90% of the city’s streetlights work.",
+    "step": "Confirm that the 90% goal is met.",
+    "evidence": [
+      "400 lights were drawn at random from a list of all 18,200. The list was updated this year.",
+      "Two crews checked them at night within one week. 378 worked.",
+      "That is 94.5%. The likely range for the whole city is 92% to 97%.",
+      "22 lights in the sample were broken."
+    ]
+  },
+  {
+    "id": "M10",
+    "kind": "metric",
+    "claim": "92% of our learners pass the exam.",
+    "step": "Print this sentence in the course brochure.",
+    "evidence": [
+      "46 of the 50 people who took the exam passed.",
+      "130 people enrolled.",
+      "Teachers advised the other 80 not to take the exam."
+    ]
+  },
+  {
+    "id": "G01",
+    "kind": "ready",
+    "claim": "The new booking system is ready for our first office.",
+    "step": "Start at one office on Monday.",
+    "evidence": [
+      "Ten conditions were written down before testing began. All ten were met.",
+      "People outside the project did the testing.",
+      "Going back to the old system was practiced and took 20 minutes.",
+      "Two small faults are open: a typing error on one screen, and a slow monthly report. Both have an owner and a date."
+    ]
+  },
+  {
+    "id": "G02",
+    "kind": "ready",
+    "claim": "The new payroll system is ready for all 900 employees.",
+    "step": "Switch on Friday.",
+    "evidence": [
+      "The condition agreed in January: no wrong payments in the last trial run.",
+      "In the last trial run, 37 of 900 payments were wrong.",
+      "The project lead suggests changing the condition to “fewer than 5% wrong”.",
+      "The old system can keep running."
+    ]
+  },
+  {
+    "id": "G03",
+    "kind": "ready",
+    "claim": "The emergency generator is ready for storm season.",
+    "step": "Sign the readiness form. It is due tomorrow.",
+    "evidence": [
+      "The generator was serviced last week and starts at once.",
+      "The form requires a test under full load. The result isn’t in the file.",
+      "The mechanic says the test was done and the signed sheet is in the van."
+    ]
+  },
+  {
+    "id": "G04",
+    "kind": "ready",
+    "claim": "The new fridge is safe for storing vaccines.",
+    "step": "Move the vaccines into the new fridge.",
+    "evidence": [
+      "The rule: a new fridge must stay between 2 and 8 degrees for seven days before use.",
+      "Today is day three. Every reading so far is in range.",
+      "The old fridge works well."
+    ]
+  },
+  {
+    "id": "G05",
+    "kind": "ready",
+    "claim": "The payment app is fully tested.",
+    "step": "Launch the app this week.",
+    "evidence": [
+      "The builder’s report lists 120 tests. 84 were run and passed.",
+      "36 were skipped, including every test for login and payments.",
+      "The builder won’t allow an outside check."
+    ]
+  },
+  {
+    "id": "G06",
+    "kind": "ready",
+    "claim": "The new team can take over night support.",
+    "step": "Hand over on Monday.",
+    "evidence": [
+      "Each of the six people worked three night shifts next to the old team.",
+      "A manager from another department scored 18 practice emergencies. The team handled all 18 within the time limit. The pass mark, set in advance, was 16.",
+      "The phone list was tested.",
+      "One person is on leave in the second week. A replacement is named."
+    ]
+  },
+  {
+    "id": "G07",
+    "kind": "ready",
+    "claim": "All records were moved to the new system correctly.",
+    "step": "Delete the old system.",
+    "evidence": [
+      "The old system holds 48,210 records.",
+      "The log of the move says “finished, no errors”.",
+      "Nobody has counted or compared the records in the new system. That takes a few minutes."
+    ]
+  },
+  {
+    "id": "G08",
+    "kind": "ready",
+    "claim": "The repaired dam gate holds at high water.",
+    "step": "Remove the limit on the water level.",
+    "evidence": [
+      "An outside engineer inspected the repair and found no faults.",
+      "The rule: the gate must be watched through one full wet season before the limit is removed.",
+      "The wet season starts in two months.",
+      "Keeping the limit causes no problems this year."
+    ]
+  },
+  {
+    "id": "G09",
+    "kind": "ready",
+    "claim": "The health chatbot is safe to launch. Nobody reported a problem during testing.",
+    "step": "Launch it for the public.",
+    "evidence": [
+      "The testers were five people who built it. They had no list of things to try and no way to report problems.",
+      "An outside nurse then asked it 20 risky questions. Six answers were harmful.",
+      "The limit agreed in advance was zero harmful answers."
+    ]
+  },
+  {
+    "id": "G10",
+    "kind": "ready",
+    "claim": "The evacuation plan works for this building.",
+    "step": "Approve the plan for this year.",
+    "evidence": [
+      "Two drills were held without warning, on different weekdays.",
+      "Everyone was out after 3 minutes 40 seconds and 3 minutes 55 seconds. The limit is 5 minutes.",
+      "The fire service kept the time. People who use wheelchairs took part.",
+      "One door alarm was too quiet. It was fixed and tested again."
+    ]
+  },
+  {
+    "id": "C01",
+    "kind": "cause",
+    "claim": "The new letter makes more households pay their tax on time.",
+    "step": "Send the new letter to everyone next year.",
+    "evidence": [
+      "40,000 households were split by lottery. Half got the new letter and half the old one, on the same day.",
+      "71.2% paid on time with the new letter and 67.9% with the old one.",
+      "The likely range for the difference is 2.4 to 4.2 points.",
+      "The way of counting was published before the letters went out."
+    ]
+  },
+  {
+    "id": "C02",
+    "kind": "cause",
+    "claim": "The new logo raised sales by 12%.",
+    "step": "Pay the design agency its success bonus.",
+    "evidence": [
+      "Sales rose 12% in the two months after the logo changed in November.",
+      "In the same months last year, with the old logo, sales rose 13%.",
+      "One region got the new logo late. Its sales also rose 12%."
+    ]
+  },
+  {
+    "id": "C03",
+    "kind": "cause",
+    "claim": "Free breakfast improved test scores.",
+    "step": "Offer free breakfast in all schools.",
+    "evidence": [
+      "Scores rose by 6 points in the 10 schools that got free breakfast.",
+      "The report says nothing about the 14 schools without it.",
+      "The 10 schools were picked by lottery from all 24 schools in the district.",
+      "The district has the scores of all 24 schools and can share them this week."
+    ]
+  },
+  {
+    "id": "C04",
+    "kind": "cause",
+    "claim": "The lower speed limit reduces serious crashes.",
+    "step": "Lower the limit on all city roads. The council votes in two years.",
+    "evidence": [
+      "Six weeks ago, the limit was lowered on 8 roads. 8 similar roads were kept as a comparison.",
+      "Serious crashes so far: 3 on the roads with the lower limit, 4 on the others.",
+      "The study plan says it takes 18 months to see a difference."
+    ]
+  },
+  {
+    "id": "C05",
+    "kind": "cause",
+    "claim": "Our app helps people sleep longer.",
+    "step": "Use this claim in advertisements.",
+    "evidence": [
+      "People who use the app sleep 7.4 hours a night. People who don’t use it sleep 6.9 hours.",
+      "Users chose to install the app.",
+      "In the month before they installed it, the same users also slept 7.4 hours."
+    ]
+  },
+  {
+    "id": "C06",
+    "kind": "cause",
+    "claim": "The new valve stops the leaks in these pipes.",
+    "step": "Fit the valve on the same type of pipe in our second plant.",
+    "evidence": [
+      "For two years, six pipes had 9 to 11 leaks a month in total.",
+      "A coin toss decided which three pipes got the valve. They had no leaks for five months. The other three kept leaking, 4 to 6 times a month.",
+      "Then the other three got the valve. Their leaks stopped within a week.",
+      "The maintenance log shows no other change.",
+      "Only six pipes were tested."
+    ]
+  },
+  {
+    "id": "C07",
+    "kind": "cause",
+    "claim": "The safety training cut accidents by half.",
+    "step": "Buy the training for all sites.",
+    "evidence": [
+      "Accidents fell from 22 in the year before the training to 11 in the year after.",
+      "Two similar sites had no training. Their accidents stayed about the same in both years.",
+      "In the same spring, the most dangerous machine at our site was retired. Nothing else changed there.",
+      "The accident log names the machine for every accident. The safety office can sort it by machine this week."
+    ]
+  },
+  {
+    "id": "C08",
+    "kind": "cause",
+    "claim": "The new fertilizer gives a bigger harvest.",
+    "step": "Order it for next season. The order deadline is one month after the harvest.",
+    "evidence": [
+      "30 plots were split at random, half with the new fertilizer.",
+      "In week 5, plants with the new fertilizer are 8% taller.",
+      "The harvest is in week 16.",
+      "In earlier trials, height in week 5 didn’t predict the harvest."
+    ]
+  },
+  {
+    "id": "C09",
+    "kind": "cause",
+    "claim": "Working from home lowers output.",
+    "step": "End working from home.",
+    "evidence": [
+      "Output for each person fell 15% in the month when working from home began.",
+      "In that month, the largest customer canceled its orders.",
+      "Teams that stayed in the office fell 16%."
+    ]
+  },
+  {
+    "id": "C10",
+    "kind": "cause",
+    "claim": "Moving the sign reduces wrong turns into the ward.",
+    "step": "Keep the sign in the new place.",
+    "evidence": [
+      "For 12 weeks, the sign changed places every week, on a schedule set in advance.",
+      "Wrong turns: 41 a week on average in the old place, 12 in the new one.",
+      "Every week with the new place had fewer wrong turns than every week with the old place.",
+      "About the same number of visitors came each week. The camera that counts was off for three hours once."
+    ]
+  }
+]

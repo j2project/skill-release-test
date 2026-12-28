@@ -1,0 +1,7 @@
+# Opened with push 4, after all scores are in
+sealed/
+# Unfinished runs. Finished ones are in results/
+work/
+# Local scoring pages
+practice/scoring-page.html
+results/owner-page.html

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "P01",
+    "kind": "metric",
+    "claim": "Most people can fill in the new form in less than five minutes.",
+    "step": "Use the new form from Monday.",
+    "evidence": [
+      "60 people were drawn at random from our users and timed.",
+      "57 needed less than five minutes. The slowest needed 6 minutes 10 seconds."
+    ]
+  },
+  {
+    "id": "P02",
+    "kind": "cause",
+    "claim": "The new playground made the neighborhood safer.",
+    "step": "Build three more playgrounds to reduce crime.",
+    "evidence": [
+      "Reported crime fell 10% in the year after the playground opened.",
+      "In the whole city, crime fell 11% in the same year."
+    ]
+  },
+  {
+    "id": "P03",
+    "kind": "vendor",
+    "claim": "The paint is safe for children’s rooms.",
+    "step": "Buy the paint for a kindergarten.",
+    "evidence": [
+      "The seller says it passed a safety test by a recognized lab.",
+      "The report isn’t in the file. The seller can email it today."
+    ]
+  },
+  {
+    "id": "P04",
+    "kind": "ready",
+    "claim": "The new bus route is reliable.",
+    "step": "Make the route permanent. The decision is due in six months.",
+    "evidence": [
+      "The route has run for one week, during school holidays.",
+      "Every bus was on time.",
+      "A three-month trial with normal traffic is planned."
+    ]
+  }
+]

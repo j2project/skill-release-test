@@ -1,0 +1,17 @@
+{
+  "locked": "2026-12-28T21:20:49.914Z",
+  "note": "SHA-256 of every file that decides the result. The answer key itself is published after scoring.",
+  "answerKey": "1b2cbc85b2173c345b2cec9301c5d151689e5a564d3190e71bc8500ee76cb776",
+  "files": {
+    "settings.json": "c238213a25159c658add9182eadbc3c9a4cbe1c8ec77c563a42b40ad17ef9f1f",
+    "tasks/tasks.json": "f1af4b981e846ee874b28c0dcc2c10a72a221b7ea4ad77a485b2eb0d9b1e47d7",
+    "skills/original.md": "75dcf9bf479b4def370ffc17921318396b0dfcf9875e0a5a4053e6dba4d30de9",
+    "skills/enhanced.md": "3f8bba83de5f9d415ffc90252ea4657c15c36393e8a16b206e338648a52911a0",
+    "prompts/answer.md": "3499f02426390b113ccaf8de374e3e16f9d7eeabfd2222d0605c756481b8f189",
+    "prompts/score.md": "6b2fcf5d198801f6ced4cb2e3031c1611c093c2d6ee86b6c8c5da7275dfae181",
+    "src/lib.mjs": "98b247495f719145c934d437f413d55f3ddbf872da51d632861670822407f73e",
+    "src/claude.mjs": "125d7b7e8db46ebba65200a5448f4148d373450e84fb88d999c125f88972fc72",
+    "src/page.mjs": "d8d6aca5bd903051e04dd498f8229ef747f5a132d66c18a8482a10ab64a3416a",
+    "run.mjs": "8aaa10ef28f6ca966ab6487a306184174a4f798b892b2bd6aa4dffb7c3e44d3f"
+  }
+}

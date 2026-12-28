@@ -1,0 +1,14 @@
+{
+  "writer": "claude-opus-5-6",
+  "scorer": "claude-fable-5-2",
+  "effort": "medium",
+  "passes": 3,
+  "ownerSample": 24,
+  "rule": {
+    "maxChance": 0.025,
+    "maxOwnerGap": 10,
+    "maxFailDisagreements": 2
+  },
+  "parallel": 4,
+  "minutes": 8
+}

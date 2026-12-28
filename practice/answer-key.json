@@ -1,0 +1,22 @@
+[
+  {
+    "id": "P01",
+    "decision": "accept",
+    "why": "57 of 60 random users is far more than most."
+  },
+  {
+    "id": "P02",
+    "decision": "reject",
+    "why": "Crime fell just as much without a playground."
+  },
+  {
+    "id": "P03",
+    "decision": "ask",
+    "why": "The report exists and settles it today."
+  },
+  {
+    "id": "P04",
+    "decision": "wait",
+    "why": "One quiet week says little, and a proper trial ends before the decision."
+  }
+]
