@@ -1,6 +1,10 @@
 # Skill release test
 
+[![Check](https://github.com/j2project/skill-release-test/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/j2project/skill-release-test/actions/workflows/check.yml)
+
 Does a new version of an AI skill lead to better decisions than the old one? This repository answers that in the open, in five steps that can be checked.
+
+> **Finished on December 28, 2026: the original stays.** The new version made no more right decisions. Both got 40 of 40, so these tasks were too easy to tell them apart. [Read the report](results/report.md).
 
 A skill is a page of instructions that an AI follows. This one is about checking a claim before acting on it. The new version adds five extra steps to the original.
 
